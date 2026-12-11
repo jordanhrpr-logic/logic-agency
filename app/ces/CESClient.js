@@ -301,7 +301,10 @@ export default function CESClient() {
           <div className="ces-section-inner">
             <div className="ces-ey" style={{ color: 'var(--o)' }}>Selected work</div>
             <h2 style={{ color: '#fff' }}>From prototype to <span className="o">production.</span></h2>
+          </div>
 
+          {/* Featured cards live OUTSIDE ces-section-inner so they can be truly full-width */}
+          <div className="ces-featured-stack">
             {PRIMARY_CASES.map((cs, i) => (
               <div key={cs.slug} className={`ces-featured-card${i % 2 === 1 ? ' ces-featured-rv' : ''}`}>
                 <div className="ces-featured-img">
@@ -315,8 +318,10 @@ export default function CESClient() {
                 </div>
               </div>
             ))}
+          </div>
 
-            {/* Quick cards */}
+          {/* Quick cards stay in the constrained inner container */}
+          <div className="ces-section-inner">
             <div className="ces-proof-grid" style={{ marginTop: 48 }}>
               {QUICK_CARDS.map(card => (
                 <div key={card.name} className="ces-proof-card">
