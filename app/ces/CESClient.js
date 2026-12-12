@@ -22,24 +22,24 @@ const FAQS = [
 ];
 
 const REEL_IMAGES = [
-  { src: '/images/work/audio-enhancement/teacher-box-blue-bg.jpg', alt: 'Audio Enhancement retail packaging' },
-  { src: '/images/work/sleepme-chilipad-system.webp', alt: 'SleepMe Chilipad packaging system' },
-  { src: '/images/work/epicutis/epicutis-kits-group-grey.jpg', alt: 'Epicutis packaging system' },
+  { src: '/images/work/sleepme/boxes-flat-lay.jpeg', alt: 'SleepMe ChiliPad packaging system — all component boxes' },
+  { src: '/images/work/echo-water/ces-booth-displays.jpg', alt: 'Echo Water CES 2026 booth — backlit floor displays' },
+  { src: '/images/work/kale/device-green-case.jpg', alt: 'Kale kids computer in green protective case' },
   { src: '/images/work/adidas-nemeziz-kit.webp', alt: 'Adidas Nemeziz influencer kit' },
   { src: '/images/work/teal-drones-hard-case.webp', alt: 'Teal Drones hard carry case' },
-  { src: '/images/work/echo-water-retail-display.webp', alt: 'Echo Water backlit retail display — CES 2026' },
+  { src: '/images/work/echo-water/counter-pop-display.png', alt: 'Echo Water counter POP display render' },
   { src: '/images/work/zeedog-airleash.webp', alt: 'Zee.Dog AirLeash holographic foil packaging' },
   { src: '/images/work/artilect-packaging.jpg', alt: 'Artilect engineered carton' },
+  { src: '/images/work/sleepme/boxes-stacked.jpeg', alt: 'SleepMe packaging — stacked unboxing sequence' },
+  { src: '/images/work/kale/event-kids-using.jpg', alt: 'Kids using Kale devices at a live event' },
   { src: '/images/work/ces-2027/teal-drones/case-06.jpg', alt: 'Teal Drones product and retail packaging' },
-  { src: '/images/work/ces-2027/teal-drones/case-05.jpg', alt: 'Teal Drones packaging system' },
   { src: '/images/work/ces-2027/teal-drones/case-04.jpg', alt: 'Teal Drones packaging detail' },
-  { src: '/images/work/ces-2027/teal-drones/case-03.jpg', alt: 'Teal Drones packaging presentation' },
   { src: '/images/work/ces-2027/futuremood/packaging.jpg', alt: 'Futuremood premium packaging system' },
   { src: '/images/work/ces-2027/lifefuels/links-kings.jpg', alt: 'Links & Kings octagonal presentation boxes' },
-  { src: '/images/work/ces-2027/v-chocolates/advent-inside.webp', alt: 'V Chocolates advent packaging' },
-  { src: '/images/work/audio-enhancement/updated-packaging-interior.jpg', alt: 'Audio Enhancement custom molded interior' },
-  { src: '/images/work/sleepme-chilipad-open.webp', alt: 'SleepMe Chilipad dock packaging — open box' },
-  { src: '/images/work/epicutis/epicutis-skincare-products.jpg', alt: 'Epicutis skincare products' },
+  { src: '/images/work/echo-water/display-family-studio.jpg', alt: 'Echo Water display family — backlit tower and shelf unit' },
+  { src: '/images/work/audio-enhancement/teacher-box-blue-bg.jpg', alt: 'Audio Enhancement retail packaging' },
+  { src: '/images/work/sleepme/boxes-lifestyle.jpeg', alt: 'SleepMe full kit spread on a bed' },
+  { src: '/images/work/kale/cad-prototypes-exploded.jpg', alt: 'Kale device CAD and prototypes' },
   { src: '/images/work/adidas-nemeziz-open.webp', alt: 'Adidas Nemeziz influencer kit — opened layers' },
   { src: '/images/work/iuno/packaging.png', alt: 'Iuno skincare packaging system' },
 ];
@@ -67,33 +67,47 @@ const EXPERTISE_AREAS = [
   },
 ];
 
-const PRIMARY_CASES = [
-  {
-    slug: 'teal-drones',
-    name: 'Teal Drones',
-    tag: 'Consumer drones',
-    img: '/images/work/ces-2027/teal-drones/case-06.jpg',
-    alt: 'Teal Drones product and retail packaging presentation',
-    summary: 'Custom hard carry case with precision-cut foam interior. Built to protect a high-value drone system through shipping and retail while delivering a premium unboxing moment.',
-    link: '/work/teal-drones',
-  },
+const CASE_SLIDES = [
   {
     slug: 'sleepme',
     name: 'SleepMe',
     tag: 'DTC sleep tech',
-    img: '/images/work/sleepme-chilipad-system.webp',
-    alt: 'SleepMe Chilipad packaging system — dock, remote, cleaner',
-    summary: 'Complete redesign of the Chilipad packaging system. Heavy, oversized product shipping direct to consumer — protection first, then customer experience, uniform brand at delivery, and clear setup guides. Six components, each in its own box, opened in sequence.',
-    link: null,
+    headline: 'Nine kit variations, one system,',
+    headlineAccent: 'zero oversize fees',
+    subtitle: 'How Logic turned a sleep-tech brand\'s mix of mismatched boxes into one premium, ship-ready packaging system for every bed size.',
+    img: '/images/work/sleepme/boxes-stacked.jpeg',
+    imgAlt: 'SleepMe ChiliPad dock, remote and carton boxes packed tightly together',
+    imgPosition: '50% 42%',
+    quote: '"Our packaging finally feels like the product inside it. Customers open one cohesive system, whatever bed size they buy."',
+    link: '/work/sleepme',
   },
   {
-    slug: 'audio-enhancement',
-    name: 'Audio Enhancement',
-    tag: 'B2B classroom hardware',
-    img: '/images/work/audio-enhancement/teacher-box-blue-bg.jpg',
-    alt: 'Audio Enhancement teacher microphone retail packaging',
-    summary: 'Audio Enhancement outgrew the factory behind their flagship classroom product. Logic stabilized quality, managed the transition to a manufacturing partner producing for global brands, and kept operations running throughout. Zero customer disruption during the move.',
-    link: '/work/audio-enhancement',
+    slug: 'echo-water',
+    name: 'Echo Water',
+    tag: 'Consumer-tech wellness',
+    headline: 'From a confusing unboxing to a',
+    headlineAccent: 'retail-ready',
+    headlineSuffix: ' display program',
+    subtitle: 'How Logic helped a consumer-tech wellness brand fix its first impression, launch at CES 2026, and give its sales team a display system that scales from flagship to mass retail.',
+    img: '/images/work/echo-water/ces-booth-displays.jpg',
+    imgAlt: 'Three lit Echo floor displays with video screens at the CES 2026 booth',
+    imgPosition: '60% 50%',
+    quote: '"We needed to look retail-ready at CES. Logic took us from concept to a finished booth in about three months."',
+    link: '/work/echo-water',
+  },
+  {
+    slug: 'kale',
+    name: 'Kale',
+    tag: 'Venture-backed hardware',
+    headline: 'Turning a concept render into',
+    headlineAccent: 'hardware',
+    headlineSuffix: ' families can hold',
+    subtitle: 'How Logic became the hardware and supply chain team for a venture-backed startup building a computer for curious kids, from first prototype to beta units.',
+    img: '/images/work/kale/cad-prototypes-exploded.jpg',
+    imgAlt: 'Kale case CAD on a tablet, surrounded by prototype parts, calipers and sketches',
+    imgPosition: '50% 50%',
+    quote: '"Logic got a real device into our hands for our investor meetings, and that changed the conversation."',
+    link: '/work/kale',
   },
 ];
 
@@ -106,11 +120,11 @@ const QUICK_CARDS = [
     line: 'CNC-etched wood presentation boxes and custom influencer kits for global product launches.',
   },
   {
-    name: 'Echo Water',
-    tag: 'CES retail displays',
-    img: '/images/work/echo-water-ces-booth.webp',
-    alt: 'Echo Water booth at CES 2026 — backlit retail displays',
-    line: 'From concept render to CES 2026 booth, then deployed to retail. Backlit displays built for the show floor.',
+    name: 'Teal Drones',
+    tag: 'Consumer drones',
+    img: '/images/work/teal-drones-hard-case.webp',
+    alt: 'Teal Drones custom hard carry case with precision-cut foam interior',
+    line: 'Custom hard carry case with precision-cut foam interior. Built for shipping, retail, and a premium unboxing.',
   },
   {
     name: 'Zee.Dog',
@@ -210,6 +224,42 @@ function ProductReel({ images }) {
   );
 }
 
+/* ── SCROLL-TRIGGERED QUOTE TYPEWRITER ── */
+function ScrollQuote({ text }) {
+  const ref = useRef(null);
+  const [visible, setVisible] = useState(false);
+  const [displayed, setDisplayed] = useState('');
+  const [done, setDone] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => { if (entry.isIntersecting) { setVisible(true); observer.disconnect(); } },
+      { threshold: 0.5 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!visible || done) return;
+    if (displayed.length >= text.length) { setDone(true); return; }
+    const id = setTimeout(() => setDisplayed(text.slice(0, displayed.length + 1)), 25);
+    return () => clearTimeout(id);
+  }, [visible, displayed, text, done]);
+
+  return (
+    <blockquote className="ces-slide-quote" ref={ref} aria-label={text}>
+      <span className="ces-quote-sr">{text}</span>
+      <span className="ces-quote-visible" aria-hidden="true">
+        {visible ? displayed : ' '}
+        {visible && !done && <span className="ces-quote-cursor" />}
+      </span>
+    </blockquote>
+  );
+}
+
 export default function CESClient() {
   const countdown = useCountdown(CES_START);
   const [openFaq, setOpenFaq] = useState(null);
@@ -295,49 +345,60 @@ export default function CESClient() {
         </div>
       </section>
 
-      {/* PRIMARY CASE STUDIES */}
-      <section id="work" className="ces-proof gd">
-        <FadeIn>
-          <div className="ces-section-inner">
-            <div className="ces-ey" style={{ color: 'var(--o)' }}>Selected work</div>
-            <h2 style={{ color: '#fff' }}>From prototype to <span className="o">production.</span></h2>
-          </div>
+      {/* SECTION HEADING — matches live site's proof section format */}
+      <section id="work" className="ces-proof ces-proof-header gd">
+        <div className="ces-section-inner">
+          <div className="ces-ey" style={{ color: 'var(--o)' }}>Selected work</div>
+          <h2 style={{ color: '#fff' }}>From prototype to <span className="o">production.</span></h2>
+        </div>
+      </section>
 
-          {/* Featured cards live OUTSIDE ces-section-inner so they can be truly full-width */}
-          <div className="ces-featured-stack">
-            {PRIMARY_CASES.map((cs, i) => (
-              <div key={cs.slug} className={`ces-featured-card${i % 2 === 1 ? ' ces-featured-rv' : ''}`}>
-                <div className="ces-featured-img">
-                  <Image src={cs.img} alt={cs.alt} width={800} height={600} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+      {/* CASE STUDY SLIDES — compact, Bryan's design */}
+      <section className="ces-slides gd">
+        {CASE_SLIDES.map((cs, i) => (
+          <div key={cs.slug} className={`ces-slide${i % 2 === 1 ? ' ces-slide-rv' : ''}`}>
+            <div className="ces-slide-text">
+              <div className="ces-slide-top">
+                <div className="ces-proof-tag">{cs.tag}</div>
+                <h3 className="ces-slide-name">{cs.name}</h3>
+                <p className="ces-slide-sub">{cs.subtitle}</p>
+                <a href={cs.link} className="ces-slide-cta">View case study <span aria-hidden="true">&rarr;</span></a>
+              </div>
+              {cs.quote && (
+                <div className="ces-slide-quote-wrap">
+                  <span className="ces-slide-quote-mark" aria-hidden="true">&ldquo;</span>
+                  <ScrollQuote text={cs.quote} />
                 </div>
-                <div className="ces-featured-body">
-                  <div className="ces-proof-tag">{cs.tag}</div>
-                  <h3>{cs.name}</h3>
-                  <p>{cs.summary}</p>
-                  {cs.link && <a href={cs.link} className="ces-case-link">Read the full case study &rarr;</a>}
+              )}
+            </div>
+            <div className="ces-slide-img">
+              <Image src={cs.img} alt={cs.imgAlt} width={820} height={760} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: cs.imgPosition }} priority={i === 0} />
+              <div className="ces-slide-overlay">
+                <p>{cs.headline} <span className="o">{cs.headlineAccent}</span>{cs.headlineSuffix || ''}</p>
+              </div>
+            </div>
+          </div>
+        ))}
+      </section>
+
+      {/* QUICK CARDS */}
+      <section className="ces-proof gd">
+        <div className="ces-section-inner">
+          <div className="ces-proof-grid">
+            {QUICK_CARDS.map(card => (
+              <div key={card.name} className="ces-proof-card">
+                <div className="ces-proof-img">
+                  <Image src={card.img} alt={card.alt} width={600} height={400} style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '8px 8px 0 0' }} />
+                </div>
+                <div className="ces-proof-body">
+                  <div className="ces-proof-tag">{card.tag}</div>
+                  <h3>{card.name}</h3>
+                  <p>{card.line}</p>
                 </div>
               </div>
             ))}
           </div>
-
-          {/* Quick cards stay in the constrained inner container */}
-          <div className="ces-section-inner">
-            <div className="ces-proof-grid" style={{ marginTop: 48 }}>
-              {QUICK_CARDS.map(card => (
-                <div key={card.name} className="ces-proof-card">
-                  <div className="ces-proof-img">
-                    <Image src={card.img} alt={card.alt} width={600} height={400} style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: '8px 8px 0 0' }} />
-                  </div>
-                  <div className="ces-proof-body">
-                    <div className="ces-proof-tag">{card.tag}</div>
-                    <h3>{card.name}</h3>
-                    <p>{card.line}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </FadeIn>
+        </div>
       </section>
 
       {/* HOW WE HELP YOU GROW — areas of expertise */}

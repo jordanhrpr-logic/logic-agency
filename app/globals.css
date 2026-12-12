@@ -1279,6 +1279,7 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .ces-logos{padding:48px 40px;background-color:var(--ow);border-bottom:1px solid var(--lt)}
 .ces-services,.ces-timeline{padding:100px 40px;background-color:var(--ces-panel,#161412);border-bottom:1px solid var(--ces-line,#2c2824)}
 .ces-proof{padding:100px 0 60px;background-color:var(--ces-panel,#161412);border-bottom:1px solid var(--ces-line,#2c2824)}
+.ces-proof-header{padding-bottom:40px;border-bottom:none}
 .ces-proof .ces-section-inner{padding-left:40px;padding-right:40px}
 .ces-faq{padding:100px 40px;background-color:var(--ces-panel2,#1e1b18)!important;border-bottom:1px solid var(--ces-line,#2c2824)}
 .ces-book{padding:100px 40px 60px;background-color:var(--ow);border-bottom:1px solid var(--lt)}
@@ -1435,18 +1436,36 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 /* Quote element — portfolio orange left border */
 .ces-quote{border-left:2px solid var(--o);padding:4px 0 4px 18px;font-family:'Poppins',sans-serif;font-weight:500;font-size:clamp(20px,2.2vw,28px);line-height:1.2;max-width:34ch;color:var(--ces-fg,#f3efe9);margin:12px 0 20px}
 
-/* Featured proof cards — full-bleed horizontal layout */
-.ces-featured-stack{width:100%;margin-top:40px}
-.ces-featured-card{display:grid;grid-template-columns:1fr 1fr;background:var(--ces-panel,#161412);border-bottom:1px solid var(--ces-line,#2c2824);overflow:hidden;margin:0;width:100%;min-height:400px;transition:box-shadow .3s}
-.ces-featured-card:first-child{border-top:1px solid var(--ces-line,#2c2824)}
-.ces-featured-card:hover{box-shadow:inset 0 0 80px rgba(255,96,10,.04)}
-.ces-featured-card.ces-featured-rv{direction:rtl}
-.ces-featured-card.ces-featured-rv > *{direction:ltr}
-.ces-featured-img{overflow:hidden;position:relative}
-.ces-featured-img img{width:100%;height:100%;object-fit:cover}
-.ces-featured-body{padding:clamp(24px,3vw,44px);display:flex;flex-direction:column;gap:10px;justify-content:center}
-.ces-featured-body h3{font-family:'Poppins',sans-serif;font-size:clamp(24px,2.6vw,34px);font-weight:760;letter-spacing:-.01em;color:var(--ces-fg,#f3efe9)}
-.ces-featured-body p{font-size:16px;line-height:1.65;color:#d4ccc1;font-family:'Instrument Sans','Poppins',system-ui,sans-serif}
+/* Case study slides — compact, Bryan's design */
+.ces-slides{padding:0}
+.ces-slide{display:grid;grid-template-columns:620fr 820fr;min-height:clamp(600px,52vw,760px);background:var(--ces-panel,#161412);border-bottom:1px solid var(--ces-line,#2c2824);overflow:hidden;position:relative}
+.ces-slide:first-child{border-top:1px solid var(--ces-line,#2c2824)}
+.ces-slide-rv{direction:rtl}
+.ces-slide-rv > *{direction:ltr}
+.ces-slide-text{padding:clamp(40px,4.5vw,64px) clamp(32px,4vw,72px);display:flex;flex-direction:column;justify-content:flex-start;gap:0}
+.ces-slide-top{display:flex;flex-direction:column;gap:16px}
+.ces-slide-name{margin:0;font-family:'Poppins',sans-serif;font-weight:760;font-size:clamp(22px,2.4vw,30px);letter-spacing:-.01em;color:var(--ces-fg,#f3efe9)}
+.ces-slide-sub{margin:0;font-size:clamp(15px,1.3vw,18px);line-height:1.5;color:#d4ccc1;max-width:460px;font-family:'Instrument Sans','Poppins',system-ui,sans-serif}
+.ces-slide-cta{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;background:var(--o);color:#120804;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s,transform .2s}
+.ces-slide-cta:hover{background:#ff8a4a;transform:translateY(-2px)}
+
+/* Quote prominence — large quote mark, left border, bigger type */
+.ces-slide-quote-wrap{display:flex;gap:12px;padding:16px 0 0;border-top:1px solid var(--ces-line,#2c2824);margin-top:20px}
+.ces-slide-quote-mark{font-family:'Poppins',sans-serif;font-size:clamp(48px,5vw,72px);font-weight:800;line-height:.8;color:var(--o);flex-shrink:0;user-select:none;opacity:.7}
+.ces-slide-quote{margin:0;padding:4px 0 0 0;border-left:3px solid var(--o);padding-left:16px;font-style:italic;font-size:clamp(16px,1.5vw,20px);line-height:1.55;color:var(--ces-fg,#f3efe9);font-family:'Instrument Sans','Poppins',system-ui,sans-serif;min-height:60px}
+.ces-quote-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.ces-quote-visible{display:block}
+.ces-quote-cursor{display:inline-block;width:2px;height:1.1em;background:var(--o);margin-left:2px;vertical-align:text-bottom;animation:ces-blink .7s step-end infinite}
+@keyframes ces-blink{0%,100%{opacity:1}50%{opacity:0}}
+
+/* Image panel + hover headline overlay */
+.ces-slide-img{position:relative;min-width:0;overflow:hidden}
+.ces-slide-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.ces-slide-img:hover img{transform:scale(1.03)}
+.ces-slide-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:clamp(24px,3vw,48px);background:linear-gradient(0deg,rgba(13,12,11,.85) 0%,rgba(13,12,11,.4) 40%,transparent 65%);opacity:0;transition:opacity .4s ease}
+.ces-slide-img:hover .ces-slide-overlay{opacity:1}
+.ces-slide-overlay p{margin:0;font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,36px);line-height:1.1;letter-spacing:-.02em;color:var(--ces-fg,#f3efe9);transform:translateY(12px);transition:transform .4s ease}
+.ces-slide-img:hover .ces-slide-overlay p{transform:translateY(0)}
 
 /* Proof grid — 3 columns with tag line */
 .ces-proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -1492,8 +1511,13 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
   .ces-countdown{gap:16px}
   .ces-countdown .cd-num{font-size:36px}
   .ces-case-layout{grid-template-columns:1fr}
-  .ces-featured-card,.ces-featured-card.ces-featured-rv{grid-template-columns:1fr;direction:ltr;min-height:auto}
-  .ces-featured-img{aspect-ratio:16/9}
+  .ces-slide,.ces-slide.ces-slide-rv{grid-template-columns:1fr;direction:ltr;min-height:auto}
+  .ces-slide-img{aspect-ratio:16/9;position:relative}
+  .ces-slide-img img{position:relative}
+  .ces-slide-overlay{opacity:1;background:linear-gradient(0deg,rgba(13,12,11,.75) 0%,transparent 50%)}
+  .ces-slide-overlay p{transform:translateY(0);font-size:clamp(18px,5vw,28px)}
+  .ces-slide-quote-mark{font-size:40px}
+  .ces-slide-quote{font-size:15px}
   .ces-accent-inner{grid-template-columns:1fr;padding-block:48px}
   .ces-close-head{font-size:clamp(32px,8.6vw,96px)}
   .ces-stat-grid{grid-template-columns:1fr}
