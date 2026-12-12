@@ -1458,14 +1458,10 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .ces-quote-cursor{display:inline-block;width:2px;height:1.1em;background:var(--o);margin-left:2px;vertical-align:text-bottom;animation:ces-blink .7s step-end infinite}
 @keyframes ces-blink{0%,100%{opacity:1}50%{opacity:0}}
 
-/* Image panel + hover headline overlay */
+/* Image panel — clickable, subtle zoom on hover */
 a.ces-slide-img,.ces-slide-img{position:relative;min-width:0;overflow:hidden;display:block;text-decoration:none;color:inherit;cursor:pointer}
 .ces-slide-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 .ces-slide-img:hover img{transform:scale(1.03)}
-.ces-slide-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;padding:clamp(24px,3vw,48px);background:linear-gradient(0deg,rgba(13,12,11,.85) 0%,rgba(13,12,11,.4) 40%,transparent 65%);opacity:0;transition:opacity .4s ease}
-.ces-slide-img:hover .ces-slide-overlay{opacity:1}
-.ces-slide-overlay p{margin:0;font-family:'Poppins',sans-serif;font-weight:700;font-size:clamp(22px,2.4vw,36px);line-height:1.1;letter-spacing:-.02em;color:var(--ces-fg,#f3efe9);transform:translateY(12px);transition:transform .4s ease}
-.ces-slide-img:hover .ces-slide-overlay p{transform:translateY(0)}
 
 /* Proof grid — 3 columns with tag line */
 .ces-proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -1521,8 +1517,6 @@ a.ces-slide-img,.ces-slide-img{position:relative;min-width:0;overflow:hidden;dis
   .ces-slide,.ces-slide.ces-slide-rv{grid-template-columns:1fr;direction:ltr;min-height:auto}
   .ces-slide-img{aspect-ratio:16/9;position:relative}
   .ces-slide-img img{position:relative}
-  .ces-slide-overlay{opacity:1;background:linear-gradient(0deg,rgba(13,12,11,.75) 0%,transparent 50%)}
-  .ces-slide-overlay p{transform:translateY(0);font-size:clamp(18px,5vw,28px)}
   .ces-slide-quote-mark{font-size:48px}
   .ces-slide-quote{font-size:19px;line-height:1.4}
   .ces-accent-inner{grid-template-columns:1fr;padding-block:48px}

@@ -414,9 +414,6 @@ export default function CESClient() {
             </div>
             <a href="https://www.logicagencyinc.com" className="ces-slide-img" target="_blank" rel="noopener noreferrer">
               <Image src={cs.img} alt={cs.imgAlt} width={820} height={760} style={{ width: '100%', height: '100%', objectFit: 'cover', objectPosition: cs.imgPosition }} priority={i === 0} />
-              <div className="ces-slide-overlay">
-                <p>{cs.headline} <span className="o">{cs.headlineAccent}</span>{cs.headlineSuffix || ''}</p>
-              </div>
             </a>
           </div>
         ))}
