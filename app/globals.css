@@ -1486,9 +1486,16 @@ a.ces-slide-img,.ces-slide-img{position:relative;min-width:0;overflow:hidden;dis
 .ces-flow-step h3{font-size:19px;font-weight:720;letter-spacing:-.5px;color:var(--ces-fg,#f3efe9);font-family:'Poppins',sans-serif;transition:color .3s}
 .ces-flow-step p{font-size:14px;line-height:1.65;color:#d4ccc1}
 
-/* Guarantee box in promise section */
-.ces-guarantee-box{max-width:720px;margin:0 auto;padding:52px 48px;background:rgba(255,96,10,.06);border:2px solid var(--o);border-radius:20px}
-.ces-guarantee-box p{font-size:16px;line-height:1.75;color:var(--ces-mute,#a59d93);margin-top:16px}
+/* Exit-intent popup */
+.ces-exit-overlay{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.7);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:24px;animation:ces-fade-in .3s ease}
+@keyframes ces-fade-in{from{opacity:0}to{opacity:1}}
+.ces-exit-modal{position:relative;max-width:620px;width:100%;padding:56px 52px;background:var(--ces-ink,#0d0c0b);border:2px solid var(--o);border-radius:20px;text-align:center;box-shadow:0 0 80px rgba(255,96,10,.12),0 24px 60px rgba(0,0,0,.5);animation:ces-slide-up .4s ease}
+@keyframes ces-slide-up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.ces-exit-close{position:absolute;top:16px;right:20px;background:none;border:none;color:var(--ces-mute,#a59d93);font-size:28px;cursor:pointer;line-height:1;padding:4px 8px;transition:color .2s}
+.ces-exit-close:hover{color:var(--ces-fg,#f3efe9)}
+.ces-exit-badge{display:inline-block;background:rgba(255,96,10,.15);color:var(--o);padding:6px 18px;border-radius:50px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin-bottom:24px;font-family:'JetBrains Mono','Poppins',ui-monospace,monospace}
+.ces-exit-modal h2{font-size:clamp(22px,3vw,32px);font-weight:800;line-height:1.15;letter-spacing:-.01em;color:var(--ces-fg,#f3efe9);margin-bottom:16px;font-family:'Poppins',sans-serif}
+.ces-exit-modal p{font-size:16px;line-height:1.75;color:var(--ces-mute,#a59d93);max-width:480px;margin:0 auto}
 
 /* FAQ dark variant */
 .ces-faq .ces-faq-list{max-width:700px;margin:0 auto}
@@ -1539,4 +1546,6 @@ a.ces-slide-img,.ces-slide-img{position:relative;min-width:0;overflow:hidden;dis
   .ces-ring-svg{width:64px;height:64px}
   .ces-ring-value{font-size:16px}
   .ces-guarantee-box{padding:36px 24px}
+  .ces-exit-modal{padding:40px 24px}
+  .ces-exit-modal h2{font-size:clamp(20px,5vw,28px)}
 }

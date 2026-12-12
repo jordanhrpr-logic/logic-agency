@@ -260,6 +260,47 @@ function ScrollQuote({ text }) {
   );
 }
 
+/* ── EXIT INTENT POPUP ── */
+function ExitIntentPopup({ onBook }) {
+  const [show, setShow] = useState(false);
+  const firedRef = useRef(false);
+
+  useEffect(() => {
+    function handleMouseLeave(e) {
+      if (firedRef.current) return;
+      if (e.clientY <= 0) {
+        firedRef.current = true;
+        setShow(true);
+      }
+    }
+    const timer = setTimeout(() => {
+      if (!firedRef.current) {
+        firedRef.current = true;
+        setShow(true);
+      }
+    }, 10000);
+    document.addEventListener('mouseleave', handleMouseLeave);
+    return () => { document.removeEventListener('mouseleave', handleMouseLeave); clearTimeout(timer); };
+  }, []);
+
+  function close() { setShow(false); }
+  function handleBook() { close(); onBook(); }
+
+  if (!show) return null;
+
+  return (
+    <div className="ces-exit-overlay" onClick={close} role="dialog" aria-modal="true" aria-label="48-hour packaging scope guarantee">
+      <div className="ces-exit-modal" onClick={e => e.stopPropagation()}>
+        <button type="button" className="ces-exit-close" onClick={close} aria-label="Close">&times;</button>
+        <div className="ces-exit-badge">Before you go</div>
+        <h2>After our meeting, we&apos;ll send you a preliminary packaging scope and cost range <span className="o">within 48 hours.</span></h2>
+        <p>No proposal required. No NDA needed. Just a straight answer on what it will take to get your product packaged and on shelf.</p>
+        <button type="button" className="bt bo" style={{ marginTop: 28 }} onClick={handleBook}>Book Your CES Meeting &rarr;</button>
+      </div>
+    </div>
+  );
+}
+
 export default function CESClient() {
   const countdown = useCountdown(CES_START);
   const [openFaq, setOpenFaq] = useState(null);
@@ -453,16 +494,7 @@ export default function CESClient() {
         </FadeIn>
       </section>
 
-      {/* POST-CES PROMISE */}
-      <section className="ces-promise gd">
-        <div className="ces-section-inner" style={{ textAlign: 'center' }}>
-          <div className="ces-guarantee-box">
-            <h2>After our meeting, we&apos;ll send you a preliminary packaging scope and cost range <span className="o">within 48 hours.</span></h2>
-            <p>No proposal required. No NDA needed. Just a straight answer on what it will take to get your product packaged and on shelf.</p>
-            <button type="button" className="bt bo" style={{ marginTop: 28 }} onClick={scrollToBooking}>Book Your CES Meeting &rarr;</button>
-          </div>
-        </div>
-      </section>
+      <ExitIntentPopup onBook={scrollToBooking} />
 
       <FooterHome />
     </>
