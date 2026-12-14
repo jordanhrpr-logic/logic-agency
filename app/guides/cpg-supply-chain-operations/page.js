@@ -6,8 +6,8 @@ import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "CPG Supply Chain Operations: Outsourced Ops for Scaling Brands",
-  "description": "Outsourced supply chain operations for CPG brands. Packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer. No annual contract.",
+  "headline": "Consumer Packaged Goods (CPG) Supply Chain Operations — Logic Agency Inc.",
+  "description": "Consumer packaged goods supply chain operations: packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer for scaling brands. No annual contract.",
   "author": {
     "@type": "Person",
     "name": "Jordan Harper",
@@ -21,7 +21,7 @@ const articleSchema = {
   },
   "mainEntityOfPage": "https://www.logicagencyinc.com/guides/cpg-supply-chain-operations",
   "datePublished": "2026-11-19",
-  "dateModified": "2026-11-19"
+  "dateModified": "2026-12-14"
 };
 
 const faqSchema = {
@@ -90,25 +90,26 @@ const breadcrumbSchema = {
 };
 
 export const metadata = {
-  title: 'CPG Supply Chain Operations: Outsourced Ops for Scaling Brands',
-  description: 'Outsourced supply chain operations for CPG brands. Packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer. No annual contract.',
-  keywords: 'cpg supply chain operations, cpg supply chain consulting, cpg supply chain management, outsourced supply chain CPG, cpg operations, supply chain solution CPG brands',
+  title: 'Consumer Packaged Goods (CPG) Supply Chain Operations — Logic Agency Inc.',
+  description: 'Consumer packaged goods supply chain operations: packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer for scaling brands. No annual contract.',
+  keywords: 'cpg supply chain operations, cpg supply chain consulting, cpg supply chain management, outsourced supply chain CPG, cpg operations, supply chain solution CPG brands, consumer packaged goods supply chain, consumer packaged goods supply chain consulting, consumer packaged goods supply chain services, consumer packaged goods supply chain solutions',
   alternates: {
     canonical: 'https://www.logicagencyinc.com/guides/cpg-supply-chain-operations',
   },
   openGraph: {
     type: 'article',
     publishedTime: '2026-11-19',
+    modifiedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    title: 'CPG Supply Chain Operations: Outsourced Ops for Scaling Brands',
-    description: 'Outsourced supply chain operations for CPG brands. Packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer. No annual contract.',
+    title: 'Consumer Packaged Goods (CPG) Supply Chain Operations — Logic Agency',
+    description: 'Consumer packaged goods supply chain operations: packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer for scaling brands.',
     url: 'https://www.logicagencyinc.com/guides/cpg-supply-chain-operations',
     images: [{ url: 'https://www.logicagencyinc.com/images/og-homepage.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CPG Supply Chain Operations: Outsourced Ops for Scaling Brands',
-    description: 'Outsourced supply chain operations for CPG brands. Packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer. No annual contract.',
+    title: 'Consumer Packaged Goods (CPG) Supply Chain Operations — Logic Agency',
+    description: 'Consumer packaged goods supply chain operations: packaging, sourcing, QC, vendor management, and retail compliance on a monthly retainer for scaling brands.',
   },
 };
 
@@ -129,11 +130,11 @@ export default function Page() {
       <section className="a-hero gl">
         <div className="a-hero-inner">
           <div className="breadcrumb"><a href="/">Logic Agency</a> &nbsp;/&nbsp; <a href="/guides">Guides</a></div>
-          <h1>CPG Supply Chain Operations: Outsourced Ops for <span className="o">Scaling Brands</span></h1>
+          <h1>Consumer Packaged Goods Supply Chain Operations for <span className="o">Scaling Brands</span></h1>
           <p className="a-lede">Supply chain operations is the execution layer between your product and the shelf. Packaging development, supplier management, production QC, logistics, inventory planning, fulfillment, and retail compliance&mdash;owned by one team, on a monthly retainer, with no annual contract. This is what Logic Agency does.</p>
           <div className="a-meta">
             <span><strong>Jordan Harper, Logic Agency Inc.</strong></span>
-            <span>Updated Nov 2026</span>
+            <span>Updated Dec 2026</span>
             <span>14 min read</span>
             <span>Guides</span>
           </div>
@@ -143,6 +144,10 @@ export default function Page() {
       {/* ARTICLE */}
       <div className="article gl">
         <div className="article-inner">
+
+          <div className="callout">
+            <p><strong>Consumer packaged goods (CPG) supply chain operations</strong> is the end-to-end execution that gets a physical product from raw materials to the customer: packaging development, supplier management, production quality control, logistics, inventory planning, fulfillment, and retail compliance. For scaling brands, it is the operating layer between the product and the shelf &mdash; and the layer most brands try to run with spreadsheets and founder time until it breaks.</p>
+          </div>
 
           <h2 id="what-cpg-supply-chain-operations-actually-means">What CPG Supply Chain Operations Actually Means</h2>
           <p>Supply chain operations is not consulting. Consulting delivers a diagnosis and a recommendation deck. Operations owns the execution: managing suppliers, running production QC, coordinating freight, tracking inventory, filing compliance documentation, and staying accountable for results every month.</p>
@@ -174,6 +179,11 @@ export default function Page() {
             <div className="cd-card"><div className="cd-num">2</div><h3>SKUs are multiplying</h3><p>New products, line extensions, seasonal SKUs, and retail-specific configurations each add supplier coordination, inventory planning, and compliance work.</p></div>
             <div className="cd-card"><div className="cd-num">3</div><h3>Retail is live or imminent</h3><p>Wholesale and retail accounts require EDI, routing guides, case-pack configurations, and chargeback compliance that DTC operations were never built for.</p></div>
             <div className="cd-card"><div className="cd-num">4</div><h3>Costs are rising without explanation</h3><p>Packaging costs, fulfillment costs, and freight costs are increasing, but nobody can point to why or quantify the landed cost per SKU per channel.</p></div>
+            <div className="cd-card"><div className="cd-num">5</div><h3>Hardware or CE brand entering production</h3><p>Venture-backed hardware and consumer electronics brands face the same operational challenges &mdash; packaging, sourcing, QC, logistics &mdash; but compressed into a 6&ndash;9 month pre-launch timeline instead of a gradual retail build. <a href="/work/kale">See how Logic helped Kale &rarr;</a></p></div>
+          </div>
+
+          <div className="callout">
+            <p><strong>Proof point &mdash; Epicutis:</strong> Logic took a science-led skincare brand from 5 packaging SKUs to 38, with 3x+ year-over-year order growth and more than 1 million units per year. The relationship started with five boxes and expanded into packaging design, primary packaging sourcing, production management, and logistics across multiple co-manufacturers. <a href="/work/epicutis">Read the full case study &rarr;</a></p>
           </div>
 
           <h2 id="how-the-retainer-model-works">How the Retainer Model Works</h2>

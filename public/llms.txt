@@ -124,6 +124,11 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 - [Contract Manufacturer vs. EMS Provider](https://www.logicagencyinc.com/blog/contract-manufacturer-vs-ems-electronics): When to use a contract manufacturer vs an electronics manufacturing services provider
 - [Board-Ready Ops Metrics for Hardware Startups](https://www.logicagencyinc.com/blog/board-ready-ops-metrics-hardware): The operations metrics hardware investors expect — BOM cost, yield, lead time, inventory turns
 - [Hardware Packaging That Survives Amazon FBA](https://www.logicagencyinc.com/blog/hardware-packaging-amazon-fba): SIOC, FFP, and prep-free certification for hardware products selling through Amazon
+- [Prototype Packaging: What to Know Before Your First Run](https://www.logicagencyinc.com/blog/prototype-packaging): Formats, MOQs, timelines, and common mistakes for hardware brands packaging their first production run
+- [Consumer Electronics Packaging: The Complete Guide](https://www.logicagencyinc.com/blog/consumer-electronics-packaging-guide): ESD protection, regulatory labeling, retail anti-theft, Amazon SIOC, and unboxing design for CE brands
+- [CES Packaging Checklist: What Hardware Brands Get Wrong](https://www.logicagencyinc.com/blog/ces-packaging-checklist): 13-week reverse timeline from booth setup to CES 2027, covering displays, packaging, and logistics
+- [Retail Display Design: From Trade Show to Store Shelf](https://www.logicagencyinc.com/blog/retail-display-design-trade-show-to-store): POP displays, counter units, floor displays, and the cost/format framework for retail expansion
+- [DFM Packaging Checklist for Hardware Brands](https://www.logicagencyinc.com/blog/dfm-packaging-checklist): Draft angles, wall thickness, material selection, tooling decisions, and mistakes that add $2-5/unit
 
 ## Contact
 
