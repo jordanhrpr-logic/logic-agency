@@ -93,6 +93,14 @@ const faqSchema = {
         "@type": "Answer",
         "text": "Interim QC is a quality control process built around existing inventory to identify and remove non-conforming units before they reach the final product. It is most valuable when a supplier issue has already produced some affected units and the brand needs to keep operations moving while the root cause is resolved."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between Logic Agency and a supply chain consultant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A consultant diagnoses and recommends. Logic owns execution — managing vendors, running QC, coordinating transitions, and staying accountable for results. On a project like Audio Enhancement, Logic had people on-site managing the actual process, not advising from the outside."
+      }
     }
   ]
 };
@@ -183,7 +191,7 @@ export default function AudioEnhancementCaseStudy() {
         </div>
       </div>
 
-      <div className="article">
+      <article>
         <div className="article-inner">
 
           <h2 id="the-problem-a-supplier-that-worked-until-it-didn-t">The Problem: A Supplier That Worked &mdash; Until It Didn&apos;t</h2>
@@ -307,7 +315,7 @@ export default function AudioEnhancementCaseStudy() {
           <CaseStudyFaqAccordion items={faqs} />
 
         </div>
-      </div>
+      </article>
 
       <section className="cta-band">
         <div className="cta-inner">

@@ -191,7 +191,7 @@ export default function KaleCaseStudy() {
         </div>
       </div>
 
-      <div className="article">
+      <article>
         <div className="article-inner">
 
           <h2 id="the-challenge">The Challenge: A Vision Without a Hardware Team</h2>
@@ -280,7 +280,7 @@ export default function KaleCaseStudy() {
           <CaseStudyFaqAccordion items={faqs} />
 
         </div>
-      </div>
+      </article>
 
       <section className="cta-band">
         <div className="cta-inner">

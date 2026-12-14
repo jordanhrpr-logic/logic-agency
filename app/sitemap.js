@@ -11,6 +11,7 @@ const modifiedByPath = {
   '/work/sleepme': '2026-12-11',
   '/work/echo-water': '2026-12-11',
   '/work/kale': '2026-12-11',
+  '/work': '2026-12-14',
   '/ces': '2026-12-14',
   '/blog': '2026-09-28',
   '/blog/retail-operations-audit': '2026-06-22',

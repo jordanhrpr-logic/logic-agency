@@ -503,6 +503,10 @@ export default function PackagingSourcingGuide() {
               <h4>Getting Your Packaging Retail-Ready</h4>
               <p>Case packs, pallet specs, retailer compliance, and the timeline nobody talks about.</p>
             </a>
+            <a href="/work/echo-water" className="related-link">
+              <h4>Echo Water &mdash; CES Launch &amp; Retail Display</h4>
+              <p>From a confusing unboxing to a 4-format retail display program across 10+ partners in 4 countries.</p>
+            </a>
           </div>
         </div>
       </section>

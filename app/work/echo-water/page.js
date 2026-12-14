@@ -191,7 +191,7 @@ export default function EchoWaterCaseStudy() {
         </div>
       </div>
 
-      <div className="article">
+      <article>
         <div className="article-inner">
 
           <h2 id="the-problem-a-premium-product-that-looked-used-on-arrival">The Problem: A Premium Product That Looked Used on Arrival</h2>
@@ -293,7 +293,7 @@ export default function EchoWaterCaseStudy() {
           <CaseStudyFaqAccordion items={faqs} />
 
         </div>
-      </div>
+      </article>
 
       <section className="cta-band">
         <div className="cta-inner">

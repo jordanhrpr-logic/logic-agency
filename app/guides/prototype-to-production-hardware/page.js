@@ -413,6 +413,10 @@ export default function PrototypeToProductionPage() {
               <h4>Audio Enhancement Case Study</h4>
               <p>How Logic managed a supplier transition with 100% pilot-run QC and zero disruption.</p>
             </a>
+            <a href="/work/kale" className="related-link">
+              <h4>Kale &mdash; From Concept to Production</h4>
+              <p>How Logic turned a concept render into 90 prototype cases in roughly four weeks for a venture-backed hardware startup.</p>
+            </a>
           </div>
         </div>
       </section>

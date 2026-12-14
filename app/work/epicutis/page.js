@@ -144,7 +144,7 @@ export default function EpicutisCaseStudy() {
         </div>
       </div>
 
-      <div className="article">
+      <article>
         <div className="article-inner">
           <h2 id="the-challenge">The Challenge</h2>
           <p>Epicutis did not start as a broad operations engagement. The original ask was simple: make a box to hold two things. That was the door.</p>
@@ -250,7 +250,7 @@ export default function EpicutisCaseStudy() {
 
           <CaseStudyFaqAccordion title="Common Questions" items={faqs} />
         </div>
-      </div>
+      </article>
 
       <section className="cta-band">
         <div className="cta-inner">

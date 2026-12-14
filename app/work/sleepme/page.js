@@ -191,7 +191,7 @@ export default function SleepMeCaseStudy() {
         </div>
       </div>
 
-      <div className="article">
+      <article>
         <div className="article-inner">
 
           <h2 id="the-problem-mismatched-boxes-at-a-premium-price">The Problem: Mismatched Boxes at a Premium Price Point</h2>
@@ -324,7 +324,7 @@ export default function SleepMeCaseStudy() {
           <CaseStudyFaqAccordion items={faqs} />
 
         </div>
-      </div>
+      </article>
 
       <section className="cta-band">
         <div className="cta-inner">

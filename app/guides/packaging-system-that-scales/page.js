@@ -366,6 +366,10 @@ export default function PackagingSystemThatScales() {
               <h4>Packaging Cost Reduction Without Sacrificing Brand</h4>
               <p>The five hidden cost drivers and where brands typically save 15-30%.</p>
             </a>
+            <a href="/work/sleepme" className="related-link">
+              <h4>SleepMe &mdash; Packaging System Design</h4>
+              <p>How Logic unified 9 kit variations into one modular packaging system with zero oversize parcel fees.</p>
+            </a>
           </div>
         </div>
       </section>

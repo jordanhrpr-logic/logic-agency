@@ -36,6 +36,7 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 - [SleepMe](https://www.logicagencyinc.com/work/sleepme): Redesigned the ChiliPad packaging system — 9 kit variations, one modular system, zero oversize parcel fees across all configurations
 - [Echo Water](https://www.logicagencyinc.com/work/echo-water): Fixed a confusing unboxing, built the CES 2026 booth, and created a 4-format retail display program now in 10+ retail partners across 4 countries
 - [Kale](https://www.logicagencyinc.com/work/kale): Turned a concept render into 90 prototype cases across two production runs in roughly four weeks for a venture-backed kids computer startup
+- [All case studies](https://www.logicagencyinc.com/work)
 
 ## Guides
 
@@ -43,18 +44,70 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 - [Prototype to Production: Hardware Playbook](https://www.logicagencyinc.com/guides/prototype-to-production-hardware): 6-9 month timeline for funded hardware brands
 - [Logic vs. Hiring a VP of Operations](https://www.logicagencyinc.com/guides/logic-vs-vp-operations): Direct cost and scope comparison
 - [Fractional Supply Chain Operations](https://www.logicagencyinc.com/guides/fractional-supply-chain-operations): What the retainer covers, costs, and when it beats a full-time hire
+- [Fractional COO vs Full-Time Hire](https://www.logicagencyinc.com/guides/fractional-coo-vs-full-time-hire): Real cost ranges, hidden costs, and decision framework for scaling CPG brands
 - [Packaging Sourcing](https://www.logicagencyinc.com/guides/packaging-sourcing): Factory vetting, MOQ math, landed cost, domestic vs overseas
+- [Building a Packaging System That Scales](https://www.logicagencyinc.com/guides/packaging-system-that-scales): Three stages of packaging maturity and five decisions that lock you in or set you free
 - [CPG Working Capital Playbook](https://www.logicagencyinc.com/guides/cpg-working-capital-playbook): Cash conversion cycle, PO financing, and when equity is the right tool
 - [3PL Selection Guide](https://www.logicagencyinc.com/guides/3pl-selection-guide): How to evaluate fulfillment partners for retail and DTC
 - [Demand Forecasting](https://www.logicagencyinc.com/guides/cpg-demand-forecasting): Safety stock formulas, S&OP rhythm, MAPE tracking
 - [Landed Cost Playbook](https://www.logicagencyinc.com/guides/landed-cost-playbook): The 6-line cost stack for imports including DIM weight
 - [Retail Chargebacks](https://www.logicagencyinc.com/guides/retail-chargebacks): Prevention, dispute process, and deduction management
 - [Co-Manufacturer Selection](https://www.logicagencyinc.com/guides/co-manufacturer-selection): Scorecard, vetting process, and total-cost comparison
+- [Co-Manufacturer Contracts](https://www.logicagencyinc.com/guides/co-manufacturer-contracts-risk): IP, tooling, capacity commitment, quality, force majeure, and exit terms with negotiation ranges
 - [Packaging Cost Reduction](https://www.logicagencyinc.com/guides/packaging-cost-reduction): Where margin leaks and how to save 15-30%
 - [Retail-Ready Packaging](https://www.logicagencyinc.com/guides/retail-ready-packaging): Case packs, compliance, and what retailers require
 - [40-Point Retail Readiness Scorecard](https://www.logicagencyinc.com/guides/retail-readiness-scorecard): Self-audit before your first retail PO
 - [Sustainable Packaging for CPG](https://www.logicagencyinc.com/guides/sustainable-packaging-cpg): PCR, mono-material, EPR compliance, retailer requirements
+- [AI for CPG Operations](https://www.logicagencyinc.com/guides/ai-for-cpg-operations): Landed cost models, safety stock, RFQs, tech packs — what AI does for CPG ops today and where it fails
+- [CPG Broker Selection Playbook](https://www.logicagencyinc.com/guides/cpg-broker-selection-playbook): Commission ranges, 8-dimension scorecard, first-90-day milestones, and clean-transition playbook
+- [CPG Channel Economics](https://www.logicagencyinc.com/guides/cpg-channel-economics): Amazon vs DTC vs retail side-by-side comparison — gross margin, contribution margin, cash cycle
+- [CPG Gross Margin Playbook](https://www.logicagencyinc.com/guides/cpg-gross-margin-playbook): Channel-specific margin ranges, contribution math, and freight moves that recover 2-5 points
+- [CPG Operations KPIs](https://www.logicagencyinc.com/guides/cpg-operations-kpis): 15 metrics with formulas and target ranges by growth stage
+- [CPG Supply Chain Operations](https://www.logicagencyinc.com/guides/cpg-supply-chain-operations): Outsourced supply chain ops — packaging, sourcing, QC, vendor management on a monthly retainer
+- [Distributor Onboarding Playbook](https://www.logicagencyinc.com/guides/distributor-onboarding-playbook): KeHE and UNFI category calendars, slotting fees, MCB math, EDI setup, and first-90-day reorder rhythm
+- [DTC to Retail Supply Chain](https://www.logicagencyinc.com/guides/dtc-to-retail-supply-chain): What your supply chain needs before the first retail PO — margin, EDI, packaging, 3PL, and inventory timing
+- [First 90 Days in Retail](https://www.logicagencyinc.com/guides/first-90-days-in-retail): Vendor onboarding, packaging checks, inventory planning, routing compliance, and reorder timing
+- [Regional to National Retail Expansion](https://www.logicagencyinc.com/guides/regional-to-national-retail-expansion): Retailer sequencing, working-capital math, distribution architecture, and OTIF exposure
 - [All 28 guides](https://www.logicagencyinc.com/guides)
+
+## Blog
+
+- [How to Get Products Into Retail Stores](https://www.logicagencyinc.com/blog/how-to-get-products-into-retail-stores): 12-18 month timeline — brands that make it through Target, Walmart, and Costco prepare operations before the pitch
+- [DTC to Retail Transition Checklist](https://www.logicagencyinc.com/blog/dtc-to-retail-transition-checklist): 60-point checklist — GS1, EDI, case packs, routing compliance, wholesale margins, and inventory planning
+- [Packaging Cost Per Unit Benchmarks](https://www.logicagencyinc.com/blog/packaging-cost-per-unit-benchmarks): Real cost ranges and COGS percentages for beauty, food, supplements, electronics, spirits, and jewelry
+- [Retail Margin Compression](https://www.logicagencyinc.com/blog/retail-margin-compression-dtc-wholesale): 65-70% DTC gross margin can land at 20-40% in retail — the full cost stack and how to model it
+- [Retailer Requirements for Emerging Brands](https://www.logicagencyinc.com/blog/retailer-requirements-emerging-brands): Category fit, margin structure, velocity proof, operational readiness, and compliance documentation
+- [Inventory Management for Beauty Brands](https://www.logicagencyinc.com/blog/inventory-management-beauty-brands): Shade proliferation, expiration dates, 12-16 week lead times, and multi-channel demand
+- [EDI Setup for Small Brands](https://www.logicagencyinc.com/blog/edi-setup-small-brands): $150-$500/month, 4-8 weeks — transactions, providers, costs, and what to do first
+- [EDI Compliance Post-Launch](https://www.logicagencyinc.com/blog/edi-compliance-consumer-brands): Failure modes, monthly audit framework, and dispute process that protect retail margins
+- [KeHE Compliance Requirements](https://www.logicagencyinc.com/blog/kehe-compliance-requirements): Fill rate, case accuracy, EDI, deductions, item setup, routing, and invoice reconciliation
+- [Retail Operations Audit](https://www.logicagencyinc.com/blog/retail-operations-audit): Chargeback, EDI, inventory, freight, and invoice issues that compound before retail growth breaks margin
+- [Retail Operations Roadmap](https://www.logicagencyinc.com/blog/retail-operations-roadmap): 30/60/90 roadmap that turns audit findings into sequenced fixes
+- [Retail Fill Rate Scorecard](https://www.logicagencyinc.com/blog/retail-fill-rate-scorecard): When canceled POs, short shipments, and timing rules make strong execution look weak
+- [Retail Inventory Planning](https://www.logicagencyinc.com/blog/retail-inventory-planning-90-day): Pipeline fill, safety stock, reorder triggers, production lead times, and 90-day forecasting
+- [Retail Chargeback Prevention](https://www.logicagencyinc.com/blog/retail-chargebacks-prevention-guide): Pre-shipment audit checklist — routing guides, labels, case packs, ASNs, and dispute framework
+- [Retail Chargeback Recovery](https://www.logicagencyinc.com/blog/retail-chargeback-recovery-cpg): Dispute process for Walmart, Target, and Kroger — what is recoverable and the documentation needed
+- [Routing Guide Compliance](https://www.logicagencyinc.com/blog/routing-guide-compliance-retail): ASN timing, carrier rules, pallet specs, appointments, and mistakes that trigger fines
+- [How to Switch 3PLs](https://www.logicagencyinc.com/blog/how-to-switch-3pl-without-losing-retail): Parallel-run framework to switch fulfillment partners without disrupting retail POs
+- [SPS Commerce Integration Checklist](https://www.logicagencyinc.com/blog/sps-commerce-integration-checklist): Item setup, EDI transactions, labels, ASNs, invoices, routing, and exception ownership
+- [Small Parcel vs LTL Distribution](https://www.logicagencyinc.com/blog/small-parcel-vs-ltl-retail-distribution): Shipment value, retailer requirements, pallet efficiency, damage risk, and handling cost
+- [CPG Broker vs Direct to Retail](https://www.logicagencyinc.com/blog/cpg-broker-vs-direct-to-retail): When to hire a broker vs going direct — economics, trade-offs, and signals
+- [Global Packaging Sourcing](https://www.logicagencyinc.com/blog/global-packaging-sourcing): RFQ through customs, quality control, IP protection, and when to stay domestic
+- [Supplier Transition Strategy](https://www.logicagencyinc.com/blog/supplier-transition-strategy-scaling-brands): Parallel-transition framework — containment, qualification, pilot QC, and cutover
+- [Quality Containment](https://www.logicagencyinc.com/blog/quality-containment-supplier-transition): Protects existing inventory while a brand investigates or qualifies a replacement supplier
+- [Supply Chain Audit](https://www.logicagencyinc.com/blog/supply-chain-audit-what-it-finds): Landed cost gaps, supplier risk, freight waste, inventory issues, and packaging cost leaks
+- [Supply Chain Technology Stack](https://www.logicagencyinc.com/blog/supply-chain-technology-stack): OMS, WMS, EDI, forecasting tools with costs and revenue-stage guidance for $5-20M brands
+- [Vendor Diversification Strategy](https://www.logicagencyinc.com/blog/vendor-diversification-strategy-cpg-brands): The 80/20 dual-sourcing framework for single-source supply chain risk
+- [US Market Entry Operations](https://www.logicagencyinc.com/blog/us-market-entry-retail-operations): Packaging adaptation, compliance, channel planning, and launch execution
+- [Packaging Partner vs Vendor](https://www.logicagencyinc.com/blog/packaging-partner-vs-vendor): Integrated partnerships compress product launches by 4-8 weeks
+- [Packaging Design and Supply Chain Partner](https://www.logicagencyinc.com/blog/packaging-design-supply-chain-partner): Fewer handoffs when creative, sourcing, production, compliance, and cost are managed together
+- [Packaging Operations for SKU Growth](https://www.logicagencyinc.com/blog/packaging-operations-sku-growth): SKU growth breaks when packaging is purchasing instead of an operating system
+- [Packaging Overhaul Roadmap](https://www.logicagencyinc.com/blog/packaging-overhaul-roadmap): Phased redesign, sourcing, validation, inventory runout, and sustainability decisions
+- [Packaging Cost Reduction Case Study](https://www.logicagencyinc.com/blog/packaging-cost-reduction-case-study): How brands reduce packaging cost and material without cheapening the experience
+- [Managed Packaging Inventory Program](https://www.logicagencyinc.com/blog/managed-packaging-inventory-program): Pre-positioned packaging so launches and replenishment are not blocked by procurement
+- [Packaging and Supply Chain Together](https://www.logicagencyinc.com/blog/operations-packaging-scaling-brands): Integrated decisions stop costing brands 15-25% in margin
+- [Reduce Packaging Costs](https://www.logicagencyinc.com/blog/reduce-packaging-costs-without-sacrificing-quality): Seven levers — DIM weight, finish engineering, vendor consolidation, and more
+- [First 90 Days Retail Operations Playbook](https://www.logicagencyinc.com/blog/first-90-days-retail-operations-playbook): Week-by-week playbook for compliance, shipping, sell-through, and replenishment
 
 ## Industry Pages
 
@@ -67,10 +120,10 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 
 ## Hardware-Specific Content
 
-- [FCC Certification Timeline & Cost](https://www.logicagencyinc.com/blog/fcc-certification-consumer-electronics)
-- [Contract Manufacturer vs. EMS Provider](https://www.logicagencyinc.com/blog/contract-manufacturer-vs-ems-electronics)
-- [Board-Ready Ops Metrics for Hardware Startups](https://www.logicagencyinc.com/blog/board-ready-ops-metrics-hardware)
-- [Hardware Packaging That Survives Amazon FBA](https://www.logicagencyinc.com/blog/hardware-packaging-amazon-fba)
+- [FCC Certification Timeline & Cost](https://www.logicagencyinc.com/blog/fcc-certification-consumer-electronics): EMC testing, RF certification, FCC ID costs and timeline for consumer electronics brands
+- [Contract Manufacturer vs. EMS Provider](https://www.logicagencyinc.com/blog/contract-manufacturer-vs-ems-electronics): When to use a contract manufacturer vs an electronics manufacturing services provider
+- [Board-Ready Ops Metrics for Hardware Startups](https://www.logicagencyinc.com/blog/board-ready-ops-metrics-hardware): The operations metrics hardware investors expect — BOM cost, yield, lead time, inventory turns
+- [Hardware Packaging That Survives Amazon FBA](https://www.logicagencyinc.com/blog/hardware-packaging-amazon-fba): SIOC, FFP, and prep-free certification for hardware products selling through Amazon
 
 ## Contact
 
