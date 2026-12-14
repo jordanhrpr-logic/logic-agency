@@ -455,6 +455,10 @@ export default function First90DaysInRetail() {
               <h4>Getting Your Packaging Retail-Ready</h4>
               <p>Case packs, pallet specs, barcodes, retailer compliance, and the timeline nobody talks about.</p>
             </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; Packaging at Scale</h4>
+              <p>From 5 SKUs to 38, with 3x+ order growth. How Logic built the packaging system behind a larger growth plan.</p>
+            </a>
           </div>
         </div>
       </section>

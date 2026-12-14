@@ -579,6 +579,10 @@ export default function RetailReadinessBible() {
               <h4>Packaging Cost Reduction Without Sacrificing Brand</h4>
               <p>Where the hidden costs are and how brands typically save 15-30% without downgrading.</p>
             </a>
+            <a href="/work/echo-water" className="related-link">
+              <h4>Echo Water &mdash; CES Launch &amp; Retail Display</h4>
+              <p>From a confusing unboxing to a 4-format retail display program across 10+ partners in 4 countries.</p>
+            </a>
           </div>
         </div>
       </section>

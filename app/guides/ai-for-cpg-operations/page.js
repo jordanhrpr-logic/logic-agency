@@ -726,6 +726,10 @@ Be specific and cite sources where possible. Flag any information that may be ou
               <h4>Packaging Cost Reduction Without Sacrificing Brand</h4>
               <p>The five hidden cost drivers and where brands typically save 15-30%.</p>
             </a>
+            <a href="/work/audio-enhancement" className="related-link">
+              <h4>Audio Enhancement &mdash; Supplier Transition</h4>
+              <p>How Logic managed a supplier transition with 100% pilot-run QC and zero customer disruption.</p>
+            </a>
           </div>
         </div>
       </section>

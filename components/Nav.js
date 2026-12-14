@@ -43,6 +43,7 @@ export default function Nav({ variant = 'guide' }) {
           <>
             <a href="#situations" onClick={close}>Who We Help</a>
             <a href="#results" onClick={close}>Results</a>
+            <a href="/work" onClick={close}>Work</a>
             {guidesDropdown}
             <a href="/blog" onClick={close}>Blog</a>
             <a href="#faq" onClick={close}>FAQ</a>
@@ -51,7 +52,7 @@ export default function Nav({ variant = 'guide' }) {
         ) : (
           <>
             <a href="/" onClick={close}>Home</a>
-            <a href="/#results" onClick={close}>Results</a>
+            <a href="/work" onClick={close}>Work</a>
             {guidesDropdown}
             <a href="/blog" onClick={close}>Blog</a>
             <a href="/#faq" onClick={close}>FAQ</a>

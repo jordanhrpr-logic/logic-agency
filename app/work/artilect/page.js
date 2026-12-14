@@ -86,7 +86,7 @@ export default function ArtilectCaseStudy() {
         <div className="cta-band-inner">
           <h2 id="spending-too-much-on-packaging">Spending too much on <em>packaging?</em></h2>
           <p>Tell us your format, volume, and what you are paying. We will tell you what a cost-engineered alternative looks like.</p>
-          <div className="cta-btns"><a href="mailto:jordan@logicagencyinc.com?subject=Packaging%20Cost%20Reduction" className="bt bo">Start a Conversation &rarr;</a></div>
+          <div className="cta-btns"><a href="https://calendly.com/sean-logicagencyinc/30min" className="bt bo">Book a Meeting &rarr;</a><a href="/guides/packaging-cost-reduction" className="bt bw">Cost Reduction Guide</a></div>
         </div>
       </section>
 
