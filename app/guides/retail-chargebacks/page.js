@@ -6,8 +6,8 @@ import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Retail Chargebacks Explained: The CPG Brand’s Guide",
-  "description": "Retail chargebacks for CPG brands explained: real cost ranges per violation, the most common deductions, a prevention framework, and dispute vs. absorb logic.",
+  "headline": "Retail Chargebacks: How CPG Brands Prevent, Dispute & Recover $500-$5,000+ Per Violation",
+  "description": "Retail chargebacks cost CPG brands $500-$5,000+ per violation at Walmart, Target, and Kroger. The prevention framework, dispute process, and when to absorb vs. fight.",
   "author": {
     "@type": "Person",
     "name": "Jordan Harper",
@@ -20,7 +20,7 @@ const articleSchema = {
   },
   "mainEntityOfPage": "https://www.logicagencyinc.com/guides/retail-chargebacks",
   "datePublished": "2026-06-15",
-  "dateModified": "2026-06-15"
+  "dateModified": "2026-12-14"
 };
 
 const faqSchema = {
@@ -67,8 +67,8 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: 'Retail Chargebacks: Costs, Prevention & Dispute Guide — Logic Agency Inc.',
-  description: 'Retail chargebacks for CPG brands explained: real cost ranges per violation, the most common deductions, a prevention framework, and dispute vs. absorb logic.',
+  title: 'Retail Chargebacks: How to Prevent, Dispute & Recover — Logic Agency Inc.',
+  description: 'Retail chargebacks cost CPG brands $500-$5,000+ per violation. The 8 most common deduction codes at Walmart, Target, and Kroger — and the prevention + dispute framework that stops them.',
   keywords: 'retail chargebacks CPG, retailer chargebacks explained, retail compliance penalties, chargeback prevention CPG, retailer deductions small brands',
   alternates: {
     canonical: 'https://www.logicagencyinc.com/guides/retail-chargebacks',
@@ -77,15 +77,15 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-06-15',
     authors: ['Jordan Harper'],
-    title: 'Retail Chargebacks: Costs, Prevention & Dispute Guide',
-    description: 'Retail chargebacks for CPG brands explained: real cost ranges per violation, the most common deductions, a prevention framework, and dispute vs. absorb logic.',
+    title: 'Retail Chargebacks: How to Prevent, Dispute & Recover',
+    description: 'Retail chargebacks cost CPG brands $500-$5,000+ per violation. The 8 most common deduction codes at Walmart, Target, and Kroger — and the prevention + dispute framework.',
     url: 'https://www.logicagencyinc.com/guides/retail-chargebacks',
     images: [{ url: 'https://www.logicagencyinc.com/images/og-retail-chargebacks.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Retail Chargebacks: Costs, Prevention & Dispute Guide',
-    description: 'Retail chargebacks for CPG brands explained: real cost ranges per violation, the most common deductions, a prevention framework, and dispute vs. absorb logic.',
+    title: 'Retail Chargebacks: How to Prevent, Dispute & Recover',
+    description: 'Retail chargebacks cost CPG brands $500-$5,000+ per violation. Prevention framework + dispute process for Walmart, Target, and Kroger.',
   },
 };
 

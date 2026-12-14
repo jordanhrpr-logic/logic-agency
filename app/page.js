@@ -324,7 +324,7 @@ export default function HomePage() {
             </div>
             <div className="ind">
               <h3>Tech, Hardware &amp; B2B Products</h3>
-              <p>Consumer electronics, wearable devices, commercial hardware. Packaging systems for retail shelves and B2B channels &mdash; built to protect sensitive components and deliver brand experience wherever products are sold.</p>
+              <p>Consumer electronics, wearable devices, commercial hardware. From <a href="/work/kale">venture-backed prototypes</a> to <a href="/work/echo-water">CES booth displays</a> and retail packaging &mdash; packaging systems that protect sensitive components, pass compliance, and scale across Amazon, retail, and direct channels.</p>
             </div>
           </FadeIn>
         </div>

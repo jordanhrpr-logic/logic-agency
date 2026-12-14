@@ -249,9 +249,9 @@ export default function Page() {
               <div><h4>Prototype to Production: Hardware Playbook</h4><p>The 6&ndash;9 month timeline for funded hardware brands.</p></div>
               <div className="guide-link-arrow">&rarr;</div>
             </a>
-            <a href="/guides/packaging-sourcing" className="guide-link-card">
+            <a href="/blog/consumer-electronics-packaging-guide" className="guide-link-card">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M7 17L17 7" /><path d="M9 7h8v8" /><path d="M5 5h6" /><path d="M5 19h14" /></svg>
-              <div><h4>How to Source Packaging Without Getting Burned</h4><p>Domestic vs. international, factory vetting, MOQ traps, and landed cost math.</p></div>
+              <div><h4>Consumer Electronics Packaging Guide</h4><p>ESD, regulatory labeling, retail anti-theft, and Amazon SIOC for CE brands.</p></div>
               <div className="guide-link-arrow">&rarr;</div>
             </a>
           </div>

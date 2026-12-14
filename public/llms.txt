@@ -30,12 +30,12 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 
 ## Case Studies
 
-- [Epicutis](https://www.logicagencyinc.com/work/epicutis): Scaled from 3 to 21+ SKUs with 15% cost savings and 90-day rolling inventory plan
-- [Audio Enhancement](https://www.logicagencyinc.com/work/audio-enhancement): Supplier transition with 100% pilot-run QC and zero customer disruption
-- [Artilect](https://www.logicagencyinc.com/work/artilect): 20% packaging cost reduction and 95% material reduction
-- [SleepMe](https://www.logicagencyinc.com/work/sleepme): Redesigned the ChiliPad packaging system — 9 kit variations, one modular system, zero oversize parcel fees across all configurations
-- [Echo Water](https://www.logicagencyinc.com/work/echo-water): Fixed a confusing unboxing, built the CES 2026 booth, and created a 4-format retail display program now in 10+ retail partners across 4 countries
-- [Kale](https://www.logicagencyinc.com/work/kale): Turned a concept render into 90 prototype cases across two production runs in roughly four weeks for a venture-backed kids computer startup
+- [Epicutis / Signum Biosciences](https://www.logicagencyinc.com/work/epicutis): How Logic grew a science-led skincare brand from 5 packaging SKUs to 38, with 3x+ year-over-year order growth and more than 1 million units per year. Packaging design, primary packaging sourcing, production management, and flexible payment terms for a scaling beauty brand.
+- [Audio Enhancement](https://www.logicagencyinc.com/work/audio-enhancement): Managed a full supplier transition for a B2B classroom microphone brand — 100% pilot-run QC pass rate, zero customer-facing disruption, and 2x manufacturing capacity. Packaging designed as a daily-use product hub, not just a shipping container.
+- [Artilect](https://www.logicagencyinc.com/work/artilect): Engineered a 3-phase packaging transition from rigid box to folding carton for a performance apparel brand — 20% landed cost reduction and 95% material reduction without compromising brand positioning or unboxing experience.
+- [SleepMe](https://www.logicagencyinc.com/work/sleepme): Redesigned the ChiliPad packaging system for a DTC sleep technology brand — unified 9 kit variations into one modular packaging system, eliminated all oversize parcel fees, and reduced shipping costs across every configuration.
+- [Echo Water](https://www.logicagencyinc.com/work/echo-water): Full packaging and display program for a consumer wellness technology brand — redesigned the unboxing experience, designed and built the CES 2026 booth in 13 weeks, and created a 4-format retail display program now in 10+ retail partners across 4 countries.
+- [Kale](https://www.logicagencyinc.com/work/kale): Prototype-to-production packaging for a venture-backed kids computer startup — turned a concept render into 90 prototype cases across two production runs in roughly four weeks, using CAD engineering and rapid domestic prototyping.
 - [All case studies](https://www.logicagencyinc.com/work)
 
 ## Guides
@@ -129,6 +129,11 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 - [CES Packaging Checklist: What Hardware Brands Get Wrong](https://www.logicagencyinc.com/blog/ces-packaging-checklist): 13-week reverse timeline from booth setup to CES 2027, covering displays, packaging, and logistics
 - [Retail Display Design: From Trade Show to Store Shelf](https://www.logicagencyinc.com/blog/retail-display-design-trade-show-to-store): POP displays, counter units, floor displays, and the cost/format framework for retail expansion
 - [DFM Packaging Checklist for Hardware Brands](https://www.logicagencyinc.com/blog/dfm-packaging-checklist): Draft angles, wall thickness, material selection, tooling decisions, and mistakes that add $2-5/unit
+- [How Much Does Product Packaging Cost in 2027?](https://www.logicagencyinc.com/blog/packaging-cost-guide-2027): Real cost ranges by format and category — folding carton, rigid box, custom molded, thermoform — plus tooling, duties, and what drives cost up or down
+- [Unboxing Experience Design for Hardware Products](https://www.logicagencyinc.com/blog/unboxing-experience-hardware): Why unboxing matters for hardware brands, the first-five-minutes framework, protective vs presentation tradeoffs, and multi-channel considerations
+- [Packaging for Crowdfunded Products: Backer to Retail](https://www.logicagencyinc.com/blog/packaging-crowdfunded-products): The 3 packaging phases for Kickstarter and Indiegogo products — prototype demo, backer fulfillment, and retail-ready packaging
+- [Supply Chain Checklist for Hardware Startups After Funding](https://www.logicagencyinc.com/blog/supply-chain-checklist-hardware-startups): 12-item checklist by phase — packaging partner, BOM review, DFM, pilot run, QC system, 3PL selection, and production ramp
+- [POP Display Costs: What Brands Actually Pay in 2027](https://www.logicagencyinc.com/blog/pop-display-cost-guide): Counter, floor, endcap, sidekick, and pallet display cost ranges with material and quantity tradeoffs for retail expansion
 
 ## Contact
 

@@ -217,9 +217,9 @@ export default function Page() {
               <div><h4>Echo Water &mdash; CES 2026 Launch</h4><p>13 weeks from brief to booth: display design, fabrication, and 4-format retail program.</p></div>
               <div className="guide-link-arrow">&rarr;</div>
             </a>
-            <a href="/ces" className="guide-link-card">
+            <a href="/blog/consumer-electronics-packaging-guide" className="guide-link-card">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M7 17L17 7" /><path d="M9 7h8v8" /><path d="M5 5h6" /><path d="M5 19h14" /></svg>
-              <div><h4>Meet Logic at CES 2027</h4><p>Book a 15-minute meeting to discuss packaging and supply chain for funded hardware brands.</p></div>
+              <div><h4>Consumer Electronics Packaging Guide</h4><p>ESD, regulatory labeling, retail anti-theft, Amazon SIOC, and unboxing design for CE brands.</p></div>
               <div className="guide-link-arrow">&rarr;</div>
             </a>
             <a href="/blog/retail-display-design-trade-show-to-store" className="guide-link-card">
