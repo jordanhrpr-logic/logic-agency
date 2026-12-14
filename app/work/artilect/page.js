@@ -40,7 +40,6 @@ export default function ArtilectCaseStudy() {
           </div>
           <div className="cs-hero-img cs-photo">
             <Image src="/images/work/artilect-packaging.jpg" alt="Artilect performance apparel packaging engineered by Logic Agency" width={1200} height={800} sizes="100vw" priority />
-            <div className="cs-hero-img-badge">Project Image</div>
           </div>
         </div>
       </section>

@@ -255,6 +255,36 @@ export default function HomePage() {
               </div>
             </div>
             <div className="cc">
+              <div className="cm"><Image src="/images/work/sleepme/boxes-flat-lay.jpeg" alt="SleepMe ChiliPad packaging system by Logic Agency" width={800} height={500} sizes="(max-width: 800px) 100vw, 50vw" /></div>
+              <div className="cb">
+                <div className="cn">DTC Sleep Tech &middot; Packaging System Design</div>
+                <h3>Nine Kit Variations, One System, Zero Oversize Fees</h3>
+                <p>We redesigned SleepMe&apos;s full ChiliPad packaging line &mdash; cover, dock, remote, hydrolayer, hose and cleaning kit &mdash; into one cohesive system that ships at standard parcel rates across every bed size.</p>
+                <div className="cx"><div className="cz"><strong>9</strong><span>Kit Variations</span></div><div className="cz"><strong>2</strong><span>Carton Configs</span></div><div className="cz"><strong>0</strong><span>Oversize Fees</span></div></div>
+                <a href="/work/sleepme" className="case-card-link">View Case Study &rarr;</a>
+              </div>
+            </div>
+            <div className="cc">
+              <div className="cm"><Image src="/images/work/echo-water/display-family-studio.jpg" alt="Echo Water retail display program and CES 2026 booth by Logic Agency" width={800} height={500} sizes="(max-width: 800px) 100vw, 50vw" /></div>
+              <div className="cb">
+                <div className="cn">Consumer-Tech Wellness &middot; CES Launch + Retail Displays</div>
+                <h3>From CES Booth to 10+ Retail Partners Across 4 Countries</h3>
+                <p>We fixed a confusing unboxing, built a 4-format retail display system from the CES 2026 booth, and gave Echo Water&apos;s sales team real production budgets for every tier of retailer.</p>
+                <div className="cx"><div className="cz"><strong>10+</strong><span>Retail Partners</span></div><div className="cz"><strong>4</strong><span>Display Formats</span></div><div className="cz"><strong>13 wks</strong><span>To CES Booth</span></div></div>
+                <a href="/work/echo-water" className="case-card-link">View Case Study &rarr;</a>
+              </div>
+            </div>
+            <div className="cc">
+              <div className="cm"><Image src="/images/work/kale/cad-prototypes-exploded.jpg" alt="Kale hardware prototype and production by Logic Agency" width={800} height={500} sizes="(max-width: 800px) 100vw, 50vw" /></div>
+              <div className="cb">
+                <div className="cn">Venture-Backed Hardware &middot; Prototype to Production</div>
+                <h3>Concept to 90 Prototype Cases in Four Weeks</h3>
+                <p>We became the hardware and supply chain team for Kale, a venture-backed kids computer startup &mdash; from concept CAD and investor-ready prototypes to 90 beta units across two production runs.</p>
+                <div className="cx"><div className="cz"><strong>~4 wks</strong><span>To Prototype</span></div><div className="cz"><strong>90</strong><span>Cases Delivered</span></div><div className="cz"><strong>2</strong><span>Source Paths</span></div></div>
+                <a href="/work/kale" className="case-card-link">View Case Study &rarr;</a>
+              </div>
+            </div>
+            <div className="cc">
               <div className="cm"><Image src="/images/gesine.jpg" alt="Gesine pre-seed brand packaging by Logic Agency" width={800} height={500} sizes="(max-width: 800px) 100vw, 50vw" /></div>
               <div className="cb">
                 <div className="cn">Packaging + Operations &middot; Growth Tier</div>

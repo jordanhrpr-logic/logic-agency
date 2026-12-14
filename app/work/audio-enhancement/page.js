@@ -161,7 +161,6 @@ export default function AudioEnhancementCaseStudy() {
 
           <div className="cs-hero-img cs-photo">
             <Image src="/images/work/audio-enhancement/teacher-box-blue-bg.jpg" alt="Audio Enhancement redesigned teacher microphone packaging by Logic Agency" width={2400} height={1800} sizes="100vw" priority />
-            <div className="cs-hero-img-badge">Project Image</div>
           </div>
         </div>
       </section>

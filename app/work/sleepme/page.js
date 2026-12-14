@@ -88,10 +88,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "How long does a multi-component packaging system redesign take?",
+      "name": "Can you handle packaging for products that also sell individual replacement parts?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Plan for 14 to 20 weeks from brief to golden samples. The timeline covers competitive benchmarking, structural design, illustration, sample rounds, master carton engineering, and pre-production approval. Complexity scales with the number of unique components and configurations."
+        "text": "Yes. The modular approach means every component has its own box that works both inside the master carton and as a standalone shipment. The visual hierarchy ensures the master kit feels complete and curated, while each individual box still represents the brand when it arrives on its own."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a full packaging system redesign take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a multi-component system, plan for 14 to 20 weeks from brief to golden samples. The timeline covers competitive benchmarking, structural design, illustration and print file development, sample rounds, master carton engineering, and pre-production approval. Complexity scales with the number of unique components and configurations, not just the number of SKUs."
       }
     }
   ]
@@ -161,7 +169,6 @@ export default function SleepMeCaseStudy() {
 
           <div className="cs-hero-img cs-photo">
             <Image src="/images/work/sleepme/boxes-flat-lay.jpeg" alt="SleepMe ChiliPad packaging system — all component boxes with blue line illustrations on matte black" width={2400} height={1800} sizes="100vw" priority />
-            <div className="cs-hero-img-badge">Project Image</div>
           </div>
         </div>
       </section>

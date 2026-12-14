@@ -88,10 +88,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "What does a hardware startup need before approaching investors with a physical product?",
+      "name": "Can Logic help with investor-ready prototypes specifically?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "An investor-ready prototype needs to look and feel finished, demonstrate the core user interaction, and survive repeated demos. It also helps to have a bill of materials at target production volume, a preliminary manufacturing path, and realistic unit cost estimates. These show investors the product is not just a concept but a buildable business."
+        "text": "Yes. An investor prototype has different requirements than a production unit — it needs to look and feel finished, demonstrate the core interaction, and survive a demo day. It does not need to be built on production tooling. Logic optimizes for speed and presentation quality at this stage, then transitions to production-grade tooling once funding is secured."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Logic stay involved after the prototype phase?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The prototype phase is where the product is proven. The next phase — production tooling, supplier qualification, BOM finalization, and launch logistics — is where most hardware startups stall. Logic maps the full path from prototype to mass production and manages the transition so the founder can focus on go-to-market."
       }
     }
   ]
@@ -161,7 +169,6 @@ export default function KaleCaseStudy() {
 
           <div className="cs-hero-img cs-photo">
             <Image src="/images/work/kale/cad-prototypes-exploded.jpg" alt="Kale device CAD exploded view on tablet surrounded by physical prototypes and calipers" width={2400} height={1800} sizes="100vw" priority />
-            <div className="cs-hero-img-badge">Project Image</div>
           </div>
         </div>
       </section>

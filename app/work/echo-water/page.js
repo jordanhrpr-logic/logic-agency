@@ -88,10 +88,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      "name": "What does a multi-format retail display program cost?",
+      "name": "What does a retail display program cost versus a one-off trade show booth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A one-off booth display can run $5,000 to $25,000 depending on size and complexity. A full retail display program costs more upfront but drops per-unit cost significantly at volume. Logic builds the cost framework so the sales team can pitch retailers with real production budgets."
+        "text": "A one-off booth display can run $5,000 to $25,000 depending on size and complexity. A retail display program — where the trade show display is the flagship and you scale down into end caps, counters, and shelf units — costs more upfront but drops per-unit cost significantly at volume. Logic builds the cost framework so the sales team can pitch retailers with real production budgets, not estimates."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Logic handle fabrication and shipping to the venue?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Logic manages the full chain from design through fabrication, quality inspection, packing, and freight to the venue. For CES specifically, that includes coordinating with the Las Vegas Convention Center receiving schedule and union labor rules for installation."
       }
     }
   ]
@@ -161,7 +169,6 @@ export default function EchoWaterCaseStudy() {
 
           <div className="cs-hero-img cs-photo">
             <Image src="/images/work/echo-water/display-family-studio.jpg" alt="Echo Water full display family — backlit tower and wood shelf unit in studio" width={2400} height={1800} sizes="100vw" priority />
-            <div className="cs-hero-img-badge">Project Image</div>
           </div>
         </div>
       </section>
