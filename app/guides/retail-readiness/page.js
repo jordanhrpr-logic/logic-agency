@@ -6,7 +6,7 @@ import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Retail Readiness Bible: Everything You Need to Launch and Scale in Retail",
+  "headline": "Retail Launch Checklist: What CPG Brands Need Before the First PO",
   "description": "A comprehensive operational playbook for brands entering retail — covering packaging systems, supply chain infrastructure, inventory forecasting, retailer compliance, cost modeling, and a phased checklist from first PO through scale.",
   "author": {
     "@type": "Person",
@@ -20,7 +20,7 @@ const articleSchema = {
   },
   "mainEntityOfPage": "https://www.logicagencyinc.com/guides/retail-readiness",
   "datePublished": "2025-02-01",
-  "dateModified": "2026-05-26"
+  "dateModified": "2026-12-14"
 };
 
 const faqSchema = {
@@ -71,9 +71,9 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: 'Retail Readiness Bible: Launch & Scale in Retail — Logic Agency Inc.',
-  description: 'The complete operational playbook for launching into retail. Packaging, supply chain, compliance, inventory, cost modeling, and a 60-point pre-PO checklist.',
-  keywords: 'how to launch product in retail, retail launch checklist, retail readiness guide, what do I need to sell in retail stores, DTC to retail transition, retail launch plan, retail supply chain, retail inventory forecasting, retail packaging checklist',
+  title: 'Retail Launch Checklist: 60 Steps Before Your First PO',
+  description: 'Packaging, EDI, inventory, compliance, and cost modeling — the 60-point checklist for getting into Walmart, Target, Costco, or independent retail.',
+  keywords: 'how to launch product in retail, retail launch checklist, retail readiness guide, what do I need to sell in retail stores, DTC to retail transition, retail launch plan, retail supply chain, retail inventory forecasting, retail packaging checklist, getting into retail stores, how to get product into Walmart, retail launch operations',
   alternates: {
     canonical: 'https://www.logicagencyinc.com/guides/retail-readiness',
   },
@@ -81,15 +81,15 @@ export const metadata = {
     type: 'article',
     publishedTime: '2025-02-01',
     authors: ['Jordan Harper'],
-    title: 'The Retail Readiness Bible',
-    description: 'The complete operational playbook for launching into retail. Packaging, supply chain, compliance, and a 60-point checklist.',
+    title: 'Retail Launch Checklist: 60 Steps Before Your First PO',
+    description: 'Packaging, EDI, inventory, compliance — the 60-point checklist for getting into retail.',
     url: 'https://www.logicagencyinc.com/guides/retail-readiness',
     images: [{ url: 'https://www.logicagencyinc.com/images/og-retail-readiness.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The Retail Readiness Bible',
-    description: 'The complete operational playbook for launching into retail. Packaging, supply chain, compliance, and a 60-point checklist.',
+    title: 'Retail Launch Checklist: 60 Steps Before Your First PO',
+    description: 'The 60-point checklist for getting into Walmart, Target, Costco, or independent retail.',
     images: ['https://www.logicagencyinc.com/images/og-retail-readiness.jpg'],
   },
 };

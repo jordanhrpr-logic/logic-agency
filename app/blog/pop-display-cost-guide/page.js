@@ -53,20 +53,20 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    images: [{ url: 'https://www.logicagencyinc.com/images/work/echo-water/counter-pop-display.png', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.logicagencyinc.com/images/work/echo-water/counter-pop-display.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'POP Display Costs: What Brands Pay in 2027',
     description: 'Real costs by format. Countertop, floor, endcap, sidekick. Temporary vs permanent, test-to-scale.',
-    images: ['https://www.logicagencyinc.com/images/work/echo-water/counter-pop-display.png'],
+    images: ['https://www.logicagencyinc.com/images/work/echo-water/counter-pop-display.jpg'],
   },
 };
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/echo-water/counter-pop-display.png', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/echo-water/counter-pop-display.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Nav variant="guide" />
@@ -86,7 +86,7 @@ export default function Page() {
       </section>
 
       <div className="b-feat">
-        <Image src="/images/work/echo-water/counter-pop-display.png" alt="Echo Water counter POP display — retail display format example" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
+        <Image src="/images/work/echo-water/counter-pop-display.jpg" alt="Echo Water counter POP display — retail display format example" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
       <article className="gl">

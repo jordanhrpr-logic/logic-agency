@@ -215,7 +215,7 @@ export default function EchoWaterCaseStudy() {
               <span>CES 2026 Booth</span>
             </div>
             <div>
-              <Image src="/images/work/echo-water/counter-pop-display.png" alt="Echo Water counter POP display render for retail deployment" width={1600} height={1200} sizes="(max-width: 800px) 100vw, 50vw" />
+              <Image src="/images/work/echo-water/counter-pop-display.jpg" alt="Echo Water counter POP display render for retail deployment" width={1600} height={1200} sizes="(max-width: 800px) 100vw, 50vw" />
               <span>Counter Display (Retail)</span>
             </div>
           </div>
@@ -316,7 +316,7 @@ export default function EchoWaterCaseStudy() {
                 <span>CES 2026 Booth</span>
               </div>
               <div className="cs-gallery-item">
-                <Image src="/images/work/echo-water/counter-pop-display.png" alt="Echo Water counter POP display render for retail deployment" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <Image src="/images/work/echo-water/counter-pop-display.jpg" alt="Echo Water counter POP display render for retail deployment" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
                 <span>Counter POP Display</span>
               </div>
             </div>

@@ -249,6 +249,10 @@ export default function Page() {
               <h4>First 90 Days in Retail</h4>
               <p>What changes once a brand moves from DTC into retailer systems.</p>
             </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; Fractional Operations at Scale</h4>
+              <p>From 5 SKUs to 38 and $2.4M in packaging orders &mdash; without the brand hiring a VP of Operations.</p>
+            </a>
           </div>
         </div>
       </section>

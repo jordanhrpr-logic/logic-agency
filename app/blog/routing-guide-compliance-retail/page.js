@@ -20,7 +20,7 @@ const articleSchema = {
   },
   "mainEntityOfPage": "https://www.logicagencyinc.com/blog/routing-guide-compliance-retail",
   "datePublished": "2026-06-17",
-  "dateModified": "2026-06-17"
+  "dateModified": "2026-12-14"
 };
 
 const breadcrumbSchema = {
@@ -81,15 +81,15 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: 'Routing Guide Compliance: ASN, Carriers & Chargeback Prevention',
-  description: 'How to comply with retail routing guides and avoid chargebacks. ASN timing, carrier rules, pallet specs, appointments, and the mistakes that trigger fines.',
-  keywords: 'retail routing guide compliance, routing guide compliance, retail chargeback prevention, CPG routing guide, ASN timing retail, retail shipment compliance',
+  title: 'Retail Routing Guide Compliance for CPG Brands',
+  description: 'Avoid $500-$5,000 chargebacks from routing violations. ASN timing, carrier rules, pallet specs, appointments, and what Walmart and Target actually check.',
+  keywords: 'retail routing guide compliance, routing guide compliance, retail chargeback prevention, CPG routing guide, ASN timing retail, retail shipment compliance, Walmart routing guide, Target routing compliance, retail routing requirements',
   alternates: {
     canonical: 'https://www.logicagencyinc.com/blog/routing-guide-compliance-retail',
   },
   openGraph: {
-    title: 'Routing Guide Compliance: ASN, Carriers & Chargeback Prevention',
-    description: 'How to comply with retail routing guides and avoid chargebacks. ASN timing, carrier rules, pallet specs, appointments, and the mistakes that trigger fines.',
+    title: 'Retail Routing Guide Compliance for CPG Brands',
+    description: 'Avoid $500-$5,000 chargebacks from routing violations. ASN timing, carrier rules, pallet specs, and what retailers actually check.',
     url: 'https://www.logicagencyinc.com/blog/routing-guide-compliance-retail',
     type: 'article',
     publishedTime: '2026-06-17',
@@ -98,8 +98,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Routing Guide Compliance: ASN, Carriers & Chargeback Prevention',
-    description: 'How to comply with retail routing guides and avoid chargebacks. ASN timing, carrier rules, pallet specs, appointments, and the mistakes that trigger fines.',
+    title: 'Retail Routing Guide Compliance for CPG Brands',
+    description: 'Avoid $500-$5,000 routing chargebacks. ASN timing, carriers, pallet specs, and what retailers check.',
     images: ['https://www.logicagencyinc.com/images/og-blog-default.jpg'],
   },
 };

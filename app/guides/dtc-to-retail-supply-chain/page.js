@@ -232,6 +232,10 @@ export default function Page() {
               <h4>Fractional Supply Chain Operations</h4>
               <p>How a fractional ops team can compress your retail readiness timeline from 12 months to 60-90 days.</p>
             </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; DTC to Retail at Scale</h4>
+              <p>From 5 packaging SKUs to 38 with 3x+ growth &mdash; the operations system that made the transition work.</p>
+            </a>
           </div>
         </div>
       </section>

@@ -907,6 +907,8 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
   .b-feat-img { height: 220px; }
   .blog-grid { grid-template-columns: 1fr; padding: 32px 24px 48px; }
   .cta-band { padding: 56px 24px; }
+  .cta-band .bt,.cta-btns .bt{width:100%;justify-content:center;min-height:48px;padding:14px 28px;font-size:15px}
+  .cta-btns{flex-direction:column;gap:12px}
 }
 
 /* ── Work / Case Study Pages ─────────────────────────────────────────────── */
@@ -983,7 +985,8 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .cs-gallery-grid a:hover img,.cs-gallery-grid .cs-gallery-item:hover img{transform:scale(1.04)}
 .cs-gallery-grid span{position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:6px 10px;border-radius:4px;opacity:0;transition:opacity .3s}
 .cs-gallery-grid a:hover span,.cs-gallery-grid .cs-gallery-item:hover span{opacity:1}
-@media(max-width:640px){.cs-gallery-grid{grid-template-columns:1fr}}
+@media(max-width:768px){.cs-gallery-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.cs-gallery-grid{grid-template-columns:1fr}}
 .guide-links{margin:36px 0}
 .guide-link-card{display:flex;align-items:center;gap:16px;padding:16px 20px;border:1px solid var(--lt);border-radius:10px;text-decoration:none;color:inherit;margin-bottom:10px;transition:border-color .2s,box-shadow .2s;background:#fff}
 .guide-link-card:hover{border-color:rgba(255,96,10,.3);box-shadow:0 4px 16px rgba(255,96,10,.06)}
@@ -998,6 +1001,15 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .ba-table td:first-child{font-weight:700;color:var(--bk)}
 .ba-table td+td{border-left:1px solid var(--lt)}
 .ba-table tbody tr:nth-child(even){background:var(--ow)}
+
+/* Table scroll shadow — indicates horizontally scrollable content on mobile */
+.ba-table,
+.article table:not(.ba-table table),
+article table:not(.ba-table table){-webkit-overflow-scrolling:touch}
+@media(max-width:768px){
+  .ba-table{position:relative}
+  .ba-table::after{content:'';position:absolute;top:0;right:0;bottom:0;width:24px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.06));pointer-events:none;border-radius:0 10px 10px 0;opacity:1;transition:opacity .3s}
+}
 
 /* Auto-style raw tables inside article bodies to match .ba-table treatment */
 .article table:not(.ba-table table),article table:not(.ba-table table){width:100%;border-collapse:collapse;margin:32px 0;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--lt)}
@@ -1063,6 +1075,8 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
   .ba-table table{min-width:560px}
   .article table:not(.ba-table table),article table:not(.ba-table table){display:block;overflow-x:auto}
   .work-snapshot,.work-steps{grid-template-columns:1fr}
+  .guide-link-card{flex-direction:column;align-items:flex-start;gap:10px}
+  .guide-link-card svg{display:none}
 }
 
 /* === GUIDE/BLOG FAQ ACCORDION (light background) === */

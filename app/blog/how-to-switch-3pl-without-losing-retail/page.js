@@ -20,7 +20,7 @@ const articleSchema = {
   },
   "mainEntityOfPage": "https://www.logicagencyinc.com/blog/how-to-switch-3pl-without-losing-retail",
   "datePublished": "2026-06-17",
-  "dateModified": "2026-06-17"
+  "dateModified": "2026-12-14"
 };
 
 const breadcrumbSchema = {
@@ -81,15 +81,15 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: 'How to Switch 3PLs: A Step-by-Step Guide for CPG Brands',
-  description: 'The step-by-step 3PL transition process for CPG brands. When to leave, how to parallel-run, protect retail POs, and switch without fulfillment disruption.',
-  keywords: 'how to switch 3PL, switching 3PL providers, 3PL transition plan, retail fulfillment transition, change warehouse provider, 3PL migration CPG',
+  title: 'How to Switch 3PLs Without Losing Retail Accounts',
+  description: 'The 60-90 day 3PL transition playbook: parallel-run setup, inventory count protocol, EDI migration, and how to protect retail POs during the switch.',
+  keywords: 'how to switch 3PL, switching 3PL providers, 3PL transition plan, retail fulfillment transition, change warehouse provider, 3PL migration CPG, 3PL parallel run, 3PL switch timeline, changing fulfillment partner',
   alternates: {
     canonical: 'https://www.logicagencyinc.com/blog/how-to-switch-3pl-without-losing-retail',
   },
   openGraph: {
-    title: 'How to Switch 3PLs: Step-by-Step for CPG Brands',
-    description: 'The step-by-step 3PL transition process for CPG brands. When to leave, how to parallel-run, protect retail POs, and switch without fulfillment disruption.',
+    title: 'How to Switch 3PLs Without Losing Retail Accounts',
+    description: 'The 60-90 day 3PL transition playbook: parallel-run, inventory counts, EDI migration, and protecting retail POs during the switch.',
     url: 'https://www.logicagencyinc.com/blog/how-to-switch-3pl-without-losing-retail',
     type: 'article',
     publishedTime: '2026-06-17',
@@ -98,8 +98,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How to Switch 3PLs: Step-by-Step for CPG Brands',
-    description: 'The step-by-step 3PL transition process for CPG brands. When to leave, how to parallel-run, protect retail POs, and switch without fulfillment disruption.',
+    title: 'How to Switch 3PLs Without Losing Retail Accounts',
+    description: 'The 60-90 day 3PL transition playbook: parallel-run, inventory counts, EDI migration, and protecting retail POs.',
     images: ['https://www.logicagencyinc.com/images/og-blog-default.jpg'],
   },
 };

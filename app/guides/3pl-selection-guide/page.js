@@ -282,6 +282,10 @@ export default function Page() {
               <h4>Retail Chargebacks Explained</h4>
               <p>How to prevent chargeback penalties — many of which originate from 3PL compliance failures.</p>
             </a>
+            <a href="/work/sleepme" className="related-link">
+              <h4>SleepMe — Zero Oversize Parcel Fees</h4>
+              <p>How Logic engineered 9 kit variations that all ship at standard rates — the fulfillment math in action.</p>
+            </a>
           </div>
         </div>
       </section>

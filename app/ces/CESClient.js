@@ -27,7 +27,7 @@ const REEL_IMAGES = [
   { src: '/images/work/kale/device-green-case.jpg', alt: 'Kale kids computer in green protective case' },
   { src: '/images/work/adidas-nemeziz-kit.webp', alt: 'Adidas Nemeziz influencer kit' },
   { src: '/images/work/teal-drones-hard-case.webp', alt: 'Teal Drones hard carry case' },
-  { src: '/images/work/echo-water/counter-pop-display.png', alt: 'Echo Water counter POP display render' },
+  { src: '/images/work/echo-water/counter-pop-display.jpg', alt: 'Echo Water counter POP display render' },
   { src: '/images/work/zeedog-airleash.webp', alt: 'Zee.Dog AirLeash holographic foil packaging' },
   { src: '/images/work/artilect-packaging.jpg', alt: 'Artilect engineered carton' },
   { src: '/images/work/sleepme/boxes-stacked.jpeg', alt: 'SleepMe packaging — stacked unboxing sequence' },

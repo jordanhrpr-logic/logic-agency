@@ -443,6 +443,10 @@ export default function LandedCostPlaybook() {
               <h4>The CPG Working Capital Playbook</h4>
               <p>How the landed cost timeline feeds the 90-180 day cash gap &mdash; and what to do about it.</p>
             </a>
+            <a href="/work/artilect" className="related-link">
+              <h4>Artilect &mdash; 20% Cost Reduction</h4>
+              <p>How Logic re-engineered packaging to cut 20% from cost and 95% from materials &mdash; landed cost math applied.</p>
+            </a>
           </div>
         </div>
       </section>

@@ -420,6 +420,10 @@ export default function Page() {
               <h4>Retail Chargebacks Explained</h4>
               <p>The deduction math that strips 5&ndash;15% of gross revenue before it reaches your bank account.</p>
             </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; Managed Inventory at Scale</h4>
+              <p>Deposit-and-balance payment terms, 1M+ units per year, and the cash flow model behind 3x+ growth.</p>
+            </a>
           </div>
         </div>
       </section>

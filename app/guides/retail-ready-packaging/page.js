@@ -6,13 +6,13 @@ import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Getting Your Packaging Retail-Ready: What Brands Need to Know Before Their First PO",
+  "headline": "Retail-Ready Packaging Requirements: Case Packs, Labels & Compliance",
   "description": "A comprehensive guide to retail packaging requirements including case packs, pallet configurations, retailer compliance specs, and the real timeline for getting shelf-ready.",
   "author": { "@type": "Person", "name": "Jordan Harper", "jobTitle": "Founder & CEO", "url": "https://www.logicagencyinc.com" },
   "publisher": { "@type": "Organization", "name": "Logic Agency Inc." },
   "mainEntityOfPage": "https://www.logicagencyinc.com/guides/retail-ready-packaging",
   "datePublished": "2025-02-01",
-  "dateModified": "2026-09-28"
+  "dateModified": "2026-12-14"
 };
 
 const faqSchema = {
@@ -43,24 +43,24 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: 'Retail-Ready Packaging: Case Packs, Compliance & First PO Guide',
-  description: 'What retailers actually require before your first PO ships. Case-pack specs, pallet configuration, GS1 barcodes, labeling, and the timeline from DTC to shelf.',
-  keywords: 'retail packaging requirements, retail-ready packaging, case pack requirements, pallet configuration, Target packaging requirements, Walmart packaging compliance, retail packaging compliance, DTC to retail packaging',
+  title: 'Retail-Ready Packaging Requirements for CPG Brands',
+  description: 'Case-pack specs, GS1 barcodes, pallet configs, and labeling for Walmart, Target, and Costco. What fails compliance and how to fix it before the first PO.',
+  keywords: 'retail packaging requirements, retail-ready packaging, case pack requirements, pallet configuration, Target packaging requirements, Walmart packaging compliance, retail packaging compliance, DTC to retail packaging, Costco packaging requirements, retail packaging checklist, retail compliance packaging',
   alternates: { canonical: 'https://www.logicagencyinc.com/guides/retail-ready-packaging' },
   openGraph: {
     type: 'article',
     publishedTime: '2025-02-01',
-    modifiedTime: '2026-09-28',
+    modifiedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    title: 'Retail-Ready Packaging: Case Packs, Compliance & First PO Guide',
-    description: 'What retailers actually require before your first PO ships. Case-pack specs, pallet configuration, GS1 barcodes, labeling, and the timeline from DTC to shelf.',
+    title: 'Retail-Ready Packaging Requirements for CPG Brands',
+    description: 'Case-pack specs, GS1 barcodes, pallet configs, and labeling rules for Walmart, Target, and Costco. What fails compliance and how to fix it.',
     url: 'https://www.logicagencyinc.com/guides/retail-ready-packaging',
     images: [{ url: 'https://www.logicagencyinc.com/images/og-retail-ready-packaging.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Retail-Ready Packaging: Case Packs, Compliance & First PO Guide',
-    description: 'What retailers actually require before your first PO ships. Case-pack specs, pallet configuration, GS1 barcodes, labeling, and the timeline from DTC to shelf.',
+    title: 'Retail-Ready Packaging Requirements for CPG Brands',
+    description: 'Case-pack specs, GS1 barcodes, pallet configs, and labeling rules for Walmart, Target, and Costco.',
     images: ['https://www.logicagencyinc.com/images/og-retail-ready-packaging.jpg'],
   },
 };
@@ -315,6 +315,14 @@ export default function RetailReadyPackaging() {
             <a href="/guides/packaging-system-that-scales" className="related-link">
               <h4>Building a Packaging System That Scales</h4>
               <p>The difference between ordering packaging and building a packaging system &mdash; and when it matters.</p>
+            </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; 38 Retail-Ready SKUs</h4>
+              <p>Packaging design, case packs, and compliance across 38 SKUs and multiple retail channels.</p>
+            </a>
+            <a href="/work/echo-water" className="related-link">
+              <h4>Echo Water &mdash; Retail Display Program</h4>
+              <p>From CES booth to 4 retail display formats across 10+ partners in 4 countries.</p>
             </a>
           </div>
         </div>

@@ -440,6 +440,11 @@ export default function RetailReadinessScorecard() {
             <p>What fractional ops covers, what it costs, and when it makes more sense than building a full in-house team.</p>
           </div>
 
+          <div className="guide-link-card">
+            <h4><a href="/work/epicutis">Epicutis &mdash; Retail-Ready at 38 SKUs</a></h4>
+            <p>How Logic built the packaging and compliance system that supports a premium skincare brand across multiple retail channels.</p>
+          </div>
+
           {/* HARDWARE ADDENDUM */}
           <h2 id="hardware-readiness-addendum">Hardware Readiness Addendum <span className="o">(6 points)</span></h2>
 

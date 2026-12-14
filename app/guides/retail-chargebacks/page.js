@@ -231,6 +231,10 @@ export default function Page() {
               <h4>Getting Your Packaging Retail-Ready</h4>
               <p>Packaging compliance requirements that prevent the most common chargeback categories.</p>
             </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; Retail Operations at Scale</h4>
+              <p>How Logic manages packaging compliance and retail execution across 38 SKUs with zero chargeback exposure.</p>
+            </a>
           </div>
         </div>
       </section>

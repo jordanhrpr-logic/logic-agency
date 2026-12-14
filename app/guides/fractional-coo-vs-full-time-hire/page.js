@@ -242,6 +242,14 @@ export default function Page() {
               <h4>Packaging Cost Reduction</h4>
               <p>Where packaging margin leaks and how to recover it without downgrading quality.</p>
             </a>
+            <a href="/work/epicutis" className="related-link">
+              <h4>Epicutis &mdash; Fractional Ops in Action</h4>
+              <p>5 &rarr; 38 SKUs and 1M+ units per year &mdash; without the brand adding a single operations hire.</p>
+            </a>
+            <a href="/work/kale" className="related-link">
+              <h4>Kale &mdash; Became Their Hardware Team</h4>
+              <p>Logic replaced the need for an in-house hardware team at a venture-backed startup &mdash; concept to 90 prototypes in 4 weeks.</p>
+            </a>
           </div>
         </div>
       </section>

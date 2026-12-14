@@ -355,6 +355,14 @@ export default function PackagingCostReduction() {
               <h4>Building a Packaging System That Scales</h4>
               <p>The difference between ordering packaging and building a packaging system &mdash; and when it matters.</p>
             </a>
+            <a href="/work/artilect" className="related-link">
+              <h4>Artilect &mdash; 20% Cost Reduction</h4>
+              <p>95% material reduction and 20% packaging cost savings through 3-phase engineering.</p>
+            </a>
+            <a href="/work/sleepme" className="related-link">
+              <h4>SleepMe &mdash; Packaging System Design</h4>
+              <p>9 kit variations engineered to eliminate oversize surcharges across every configuration.</p>
+            </a>
           </div>
         </div>
       </section>
