@@ -102,7 +102,7 @@ export default function WorkIndex() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <Nav variant="guide" />
 
-      <section className="b-hero gl">
+      <section className="b-hero gd">
         <div className="b-hero-inner">
           <div className="breadcrumb"><a href="/">Logic Agency</a> &nbsp;/&nbsp; Client Work</div>
           <h1>Client <span className="o">Work</span></h1>

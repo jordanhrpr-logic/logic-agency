@@ -1,6 +1,7 @@
 import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import CaseStudyFaqAccordion from '@/components/CaseStudyFaqAccordion';
+import FadeIn from '@/components/FadeIn';
 import Image from 'next/image';
 
 const faqs = [
@@ -173,23 +174,25 @@ export default function SleepMeCaseStudy() {
         </div>
       </section>
 
-      <div className="stat-bar">
-        <div className="stat-box">
-          <div className="stat-num">9</div>
-          <div className="stat-label">Kit Variations</div>
-          <div className="stat-note">One modular system, every bed size</div>
+      <FadeIn>
+        <div className="stat-bar">
+          <div className="stat-box">
+            <div className="stat-num">9</div>
+            <div className="stat-label">Kit Variations</div>
+            <div className="stat-note">One modular system, every bed size</div>
+          </div>
+          <div className="stat-box">
+            <div className="stat-num">2</div>
+            <div className="stat-label">Master Carton Configs</div>
+            <div className="stat-note">Single Set and Companion Set</div>
+          </div>
+          <div className="stat-box">
+            <div className="stat-num">0</div>
+            <div className="stat-label">Oversize Parcel Fees</div>
+            <div className="stat-note">Every kit ships at standard rates</div>
+          </div>
         </div>
-        <div className="stat-box">
-          <div className="stat-num">2</div>
-          <div className="stat-label">Master Carton Configs</div>
-          <div className="stat-note">Single Set and Companion Set</div>
-        </div>
-        <div className="stat-box">
-          <div className="stat-num">0</div>
-          <div className="stat-label">Oversize Parcel Fees</div>
-          <div className="stat-note">Every kit ships at standard rates</div>
-        </div>
-      </div>
+      </FadeIn>
 
       <article>
         <div className="article-inner">
@@ -220,45 +223,49 @@ export default function SleepMeCaseStudy() {
 
           <p>Logic handled this as a system design problem, not a box design problem. Each decision had to work across nine kit variations and two master carton configurations without creating separate packaging lines.</p>
 
-          <div className="step-list">
-            <div className="step">
-              <div className="step-n">1</div>
-              <div>
-                <h4>Benchmark the Category</h4>
-                <p>We audited competitors&apos; unboxing experiences, from branding to plastic use to setup guidance, to define where SleepMe could lead. The audit covered Eight Sleep, Ooler, and several DTC wellness brands to establish both the floor and the ceiling for what a sleep-tech customer expects when they open the box.</p>
+          <FadeIn>
+            <div className="step-list">
+              <div className="step">
+                <div className="step-n">1</div>
+                <div>
+                  <h4>Benchmark the Category</h4>
+                  <p>We audited competitors&apos; unboxing experiences, from branding to plastic use to setup guidance, to define where SleepMe could lead. The audit covered Eight Sleep, Ooler, and several DTC wellness brands to establish both the floor and the ceiling for what a sleep-tech customer expects when they open the box.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">2</div>
+                <div>
+                  <h4>Design One Family</h4>
+                  <p>We created a consistent visual system across every component box, with custom product illustrations and clear setup drawings. Matte black exterior, blue line art identifying contents, and a typographic hierarchy that works whether the box is the size of a remote control or a full-size cover. One brand language, applied modularly.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">3</div>
+                <div>
+                  <h4>Engineer the Pack-Out</h4>
+                  <p>We built two master carton configurations: a Single Set, and a Companion Set that pairs with it for two-zone beds. Both are sized to stay under parcel oversize limits. We simplified inner packaging to cut carton dimensions further &mdash; the goal was maximum protection at minimum combined length-plus-girth, so every configuration ships at standard parcel rates.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">4</div>
+                <div>
+                  <h4>Guide the First Night</h4>
+                  <p>We designed quick start guides, dock and remote pamphlets and hangtags, so setup feels as premium as the product. Each printed piece follows the same visual system and anticipates the questions a customer asks during first use &mdash; not a manual they file and forget.</p>
+                </div>
               </div>
             </div>
-            <div className="step">
-              <div className="step-n">2</div>
-              <div>
-                <h4>Design One Family</h4>
-                <p>We created a consistent visual system across every component box, with custom product illustrations and clear setup drawings. Matte black exterior, blue line art identifying contents, and a typographic hierarchy that works whether the box is the size of a remote control or a full-size cover. One brand language, applied modularly.</p>
-              </div>
-            </div>
-            <div className="step">
-              <div className="step-n">3</div>
-              <div>
-                <h4>Engineer the Pack-Out</h4>
-                <p>We built two master carton configurations: a Single Set, and a Companion Set that pairs with it for two-zone beds. Both are sized to stay under parcel oversize limits. We simplified inner packaging to cut carton dimensions further &mdash; the goal was maximum protection at minimum combined length-plus-girth, so every configuration ships at standard parcel rates.</p>
-              </div>
-            </div>
-            <div className="step">
-              <div className="step-n">4</div>
-              <div>
-                <h4>Guide the First Night</h4>
-                <p>We designed quick start guides, dock and remote pamphlets and hangtags, so setup feels as premium as the product. Each printed piece follows the same visual system and anticipates the questions a customer asks during first use &mdash; not a manual they file and forget.</p>
-              </div>
-            </div>
-          </div>
+          </FadeIn>
 
           <h2 id="the-outcome-cohesive-premium-every-bed-size">The Outcome: Cohesive, Premium, Every Bed Size</h2>
 
           <p>SleepMe now ships a cohesive, premium unboxing across its full product line and every bed size, with fewer, smaller cartons and setup guidance built into the box.</p>
 
-          <div className="cs-quote">
-            <p>&quot;Our packaging finally feels like the product inside it. Customers open one cohesive system, whatever bed size they buy.&quot;</p>
-            <div className="cs-quote-attr"><span>SleepMe</span> &mdash; Packaging Lead</div>
-          </div>
+          <FadeIn>
+            <div className="cs-quote">
+              <p>&quot;Our packaging finally feels like the product inside it. Customers open one cohesive system, whatever bed size they buy.&quot;</p>
+              <div className="cs-quote-attr"><span>SleepMe</span> &mdash; Founder</div>
+            </div>
+          </FadeIn>
 
           <p>The modular approach means SleepMe can add SKUs or kit configurations without redesigning the packaging system. Each new component gets a box that follows the established visual language and slots into the existing master carton engineering. That is the difference between a packaging project and a packaging program.</p>
 
@@ -268,30 +275,32 @@ export default function SleepMeCaseStudy() {
 
           <p>Brands that solve the box without solving the system end up with premium packaging that doesn&apos;t fit the carton, or cartons that fit the carrier limits but deliver an incoherent opening experience. Logic designs both as one decision.</p>
 
-          <h3>Services Delivered</h3>
-          <div className="guide-links">
-            <div className="guide-link-card" style={{ cursor: 'default' }}>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 12l3 3 5-5"></path></svg>
-              <div>
-                <h4>Competitive packaging audit</h4>
-                <p>Category benchmark across sleep-tech competitors.</p>
+          <FadeIn>
+            <h3>Services Delivered</h3>
+            <div className="guide-links">
+              <div className="guide-link-card" style={{ cursor: 'default' }}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 12l3 3 5-5"></path></svg>
+                <div>
+                  <h4>Competitive packaging audit</h4>
+                  <p>Category benchmark across sleep-tech competitors.</p>
+                </div>
+              </div>
+              <div className="guide-link-card" style={{ cursor: 'default' }}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18M3 9h18"></path></svg>
+                <div>
+                  <h4>Packaging system design</h4>
+                  <p>One modular visual system across 9 kit variations.</p>
+                </div>
+              </div>
+              <div className="guide-link-card" style={{ cursor: 'default' }}>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                <div>
+                  <h4>Structural engineering &amp; pack-out optimization</h4>
+                  <p>Master carton configs under oversize thresholds.</p>
+                </div>
               </div>
             </div>
-            <div className="guide-link-card" style={{ cursor: 'default' }}>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18M3 9h18"></path></svg>
-              <div>
-                <h4>Packaging system design</h4>
-                <p>One modular visual system across 9 kit variations.</p>
-              </div>
-            </div>
-            <div className="guide-link-card" style={{ cursor: 'default' }}>
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
-              <div>
-                <h4>Structural engineering &amp; pack-out optimization</h4>
-                <p>Master carton configs under oversize thresholds.</p>
-              </div>
-            </div>
-          </div>
+          </FadeIn>
 
           <h3>Related Reading</h3>
           <div className="guide-links">
@@ -325,6 +334,28 @@ export default function SleepMeCaseStudy() {
 
         </div>
       </article>
+
+      <section className="sc wh" style={{ padding: '48px 40px' }}>
+        <FadeIn>
+          <div className="cs-gallery">
+            <h3>Project Gallery</h3>
+            <div className="cs-gallery-grid">
+              <div className="cs-gallery-item">
+                <Image src="/images/work/sleepme/boxes-flat-lay.jpeg" alt="SleepMe ChiliPad packaging system — all component boxes with blue line illustrations on matte black" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Full System &mdash; Flat Lay</span>
+              </div>
+              <div className="cs-gallery-item">
+                <Image src="/images/work/sleepme/boxes-stacked.jpeg" alt="SleepMe packaging — stacked unboxing sequence showing all component boxes" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Stacked Unboxing Sequence</span>
+              </div>
+              <div className="cs-gallery-item">
+                <Image src="/images/work/sleepme/boxes-lifestyle.jpeg" alt="SleepMe full ChiliPad kit spread on a bed — lifestyle photography" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Lifestyle &mdash; Full Kit</span>
+              </div>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
 
       <section className="cta-band">
         <div className="cta-inner">

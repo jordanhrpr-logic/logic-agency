@@ -1,6 +1,7 @@
 import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
+import FadeIn from '@/components/FadeIn';
 import Image from 'next/image';
 
 const faqs = [
@@ -132,6 +133,8 @@ export default function Page() {
 
           <p>The packaging format determines cost, timeline, and minimum order quantity. Here are the options hardware startups actually choose between:</p>
 
+          <FadeIn>
+          <div className="ba-table">
           <table>
             <thead><tr><th>Format</th><th>Best For</th><th>MOQ (Domestic)</th><th>Unit Cost Range</th><th>Tooling Cost</th></tr></thead>
             <tbody>
@@ -143,6 +146,8 @@ export default function Page() {
               <tr><td>EVA/foam insert</td><td>Heavy or fragile products</td><td>100&ndash;500</td><td>$1.00&ndash;$5.00</td><td>$500&ndash;$2,000</td></tr>
             </tbody>
           </table>
+          </div>
+          </FadeIn>
 
           <p>The format decision is not just about aesthetics. It determines your COGS, your shipping cost (DIM weight), your assembly time, and whether the package survives the carrier network. A rigid box that looks premium but adds 40% to DIM weight costs more in shipping over the product&apos;s lifetime than the box itself.</p>
 
@@ -150,11 +155,43 @@ export default function Page() {
 
           <p>Hardware startups face a catch-22: you need packaging to ship product, but you do not have the volume to justify production tooling. Here is how to navigate it:</p>
 
-          <p><strong>For 10&ndash;50 units (investor samples, beta):</strong> Use digitally printed folding cartons or hand-assembled rigid boxes. Per-unit cost is high ($10&ndash;$30) but total spend is $500&ndash;$1,500. No tooling required. Turnaround is 5&ndash;10 business days domestically.</p>
-
-          <p><strong>For 100&ndash;500 units (crowdfunding fulfillment, early sales):</strong> Domestic short-run production. Expect $2,000&ndash;$5,000 total including setup. Quality is production-grade but per-unit cost is 2&ndash;3x what it would be at 5,000 units.</p>
-
-          <p><strong>For 1,000&ndash;5,000 units (first retail order, Series A inventory):</strong> This is where production tooling starts making sense. Invest in proper die-cutting tools and molds. Per-unit cost drops to the ranges in the table above. International sourcing becomes viable at the upper end of this range.</p>
+          <FadeIn>
+          <div className="cd-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
+            <div className="cd-card" style={{ borderTop: '3px solid var(--o)' }}>
+              <div className="cd-num" style={{ fontSize: '20px', letterSpacing: '-1px' }}>10&ndash;50</div>
+              <h3 style={{ fontSize: '13px', marginBottom: '8px' }}>Investor Samples &amp; Beta</h3>
+              <p>Digitally printed folding cartons or hand-assembled rigid boxes. No tooling required.</p>
+              <div style={{ marginTop: '12px', padding: '12px', background: 'var(--ow)', borderRadius: '8px' }}>
+                <div style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: 'var(--gr)', marginBottom: '6px' }}>Economics</div>
+                <div style={{ fontSize: '14px', color: 'var(--bk)' }}><strong style={{ color: 'var(--o)' }}>$10&ndash;$30</strong> per unit</div>
+                <div style={{ fontSize: '14px', color: 'var(--bk)' }}><strong>$500&ndash;$1,500</strong> total spend</div>
+                <div style={{ fontSize: '12px', color: 'var(--gr)', marginTop: '4px' }}>5&ndash;10 business days domestic</div>
+              </div>
+            </div>
+            <div className="cd-card" style={{ borderTop: '3px solid var(--o)' }}>
+              <div className="cd-num" style={{ fontSize: '20px', letterSpacing: '-1px' }}>100&ndash;500</div>
+              <h3 style={{ fontSize: '13px', marginBottom: '8px' }}>Crowdfunding &amp; Early Sales</h3>
+              <p>Domestic short-run production. Quality is production-grade but per-unit cost is 2&ndash;3x higher than at 5,000 units.</p>
+              <div style={{ marginTop: '12px', padding: '12px', background: 'var(--ow)', borderRadius: '8px' }}>
+                <div style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: 'var(--gr)', marginBottom: '6px' }}>Economics</div>
+                <div style={{ fontSize: '14px', color: 'var(--bk)' }}><strong style={{ color: 'var(--o)' }}>2&ndash;3x</strong> production per-unit cost</div>
+                <div style={{ fontSize: '14px', color: 'var(--bk)' }}><strong>$2,000&ndash;$5,000</strong> total incl. setup</div>
+                <div style={{ fontSize: '12px', color: 'var(--gr)', marginTop: '4px' }}>Setup fees amortized over run</div>
+              </div>
+            </div>
+            <div className="cd-card" style={{ borderTop: '3px solid var(--o)' }}>
+              <div className="cd-num" style={{ fontSize: '20px', letterSpacing: '-1px' }}>1K&ndash;5K</div>
+              <h3 style={{ fontSize: '13px', marginBottom: '8px' }}>First Retail Order / Series&nbsp;A</h3>
+              <p>Production tooling makes sense here. Die-cutting tools and molds pay for themselves. International sourcing viable at the upper end.</p>
+              <div style={{ marginTop: '12px', padding: '12px', background: 'var(--ow)', borderRadius: '8px' }}>
+                <div style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1.5px', color: 'var(--gr)', marginBottom: '6px' }}>Economics</div>
+                <div style={{ fontSize: '14px', color: 'var(--bk)' }}><strong style={{ color: 'var(--o)' }}>$0.30&ndash;$12</strong> per unit (format-dependent)</div>
+                <div style={{ fontSize: '14px', color: 'var(--bk)' }}><strong>$500&ndash;$8,000</strong> tooling investment</div>
+                <div style={{ fontSize: '12px', color: 'var(--gr)', marginTop: '4px' }}>See format table above for ranges</div>
+              </div>
+            </div>
+          </div>
+          </FadeIn>
 
           <div className="callout">
             <p><strong>The MOQ trap:</strong> Some suppliers quote artificially low MOQs to win the order, then deliver poor quality or miss lead times. If a supplier says they can do 200 rigid boxes at $4 each, ask who else they produce for at that volume. If the answer is nobody, the quote is not real.</p>
@@ -162,6 +199,7 @@ export default function Page() {
 
           <h2 id="common-mistakes">Six Mistakes That Add $10K+ to First Runs</h2>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>Designing packaging before the product is locked</h3><p>Every product dimension change cascades into the packaging: insert shape, box size, DIM weight, pallet configuration. One product revision can invalidate $5,000&ndash;$15,000 in packaging tooling.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>Ignoring DIM weight until the first invoice</h3><p>Carriers charge by DIM weight, not actual weight. A box that is 1 inch too tall in every dimension adds $2&ndash;$5 per shipment in oversize surcharges. Over 10,000 units, that is $20,000&ndash;$50,000.</p></div>
@@ -170,11 +208,14 @@ export default function Page() {
             <div className="cd-card"><div className="cd-num">5</div><h3>Ordering production tooling from an overseas supplier without samples</h3><p>Saving $1,000 on tooling by going overseas without a sample round risks a $10,000 re-cut if the first production run does not match the design intent. Always approve a golden sample before committing to a full order.</p></div>
             <div className="cd-card"><div className="cd-num">6</div><h3>Not planning for multi-channel from day one</h3><p>A package designed only for DTC will fail Amazon SIOC testing and retail compliance. Building in dual-channel capability from the start costs $500&ndash;$1,000 more. Retrofitting it later costs $5,000&ndash;$15,000 in redesign and new tooling.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="us-vs-china">US vs. China Prototype Sourcing</h2>
 
           <p>Both paths have trade-offs. The right choice depends on timeline, volume, and how close your product design is to final.</p>
 
+          <FadeIn>
+          <div className="ba-table">
           <table>
             <thead><tr><th>Factor</th><th>US Prototyping</th><th>China Prototyping</th></tr></thead>
             <tbody>
@@ -185,6 +226,8 @@ export default function Page() {
               <tr><td>Best for</td><td>Fast iteration, investor demos, design validation</td><td>Production-representative samples, cost validation at volume</td></tr>
             </tbody>
           </table>
+          </div>
+          </FadeIn>
 
           <p>The most effective approach for funded startups: prototype in the US for speed, then get production samples from the factory that will actually make the final product. This gives you the best of both &mdash; fast iteration and production-accurate validation.</p>
 

@@ -922,12 +922,12 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .cs-meta{display:flex;gap:32px;align-items:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;color:rgba(255,255,255,.45);flex-wrap:wrap}
 .cs-meta strong{color:rgba(255,255,255,.8)}
 .cs-meta-pill{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:4px 12px;border-radius:20px;font-size:12px}
-.cs-hero-img{margin:48px 0 -40px;height:340px;background:linear-gradient(135deg,#1a1a1a 0%,#2a2a2a 100%);border-radius:12px;border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.cs-hero-img{margin:48px 0 0;height:auto;min-height:300px;background:linear-gradient(135deg,#1a1a1a 0%,#2a2a2a 100%);border-radius:12px;border:1px solid rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 .cs-hero-img::after{content:'[ Product / Project Image Placeholder ]';font-size:13px;color:rgba(255,255,255,.25);font-style:italic;letter-spacing:.5px}
 .cs-hero-img.cs-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.18));pointer-events:none}
 .cs-hero-img.cs-photo img{width:100%;height:100%;object-fit:cover;display:block}
 .cs-hero-img-badge{position:absolute;bottom:16px;right:16px;background:var(--o);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:4px;letter-spacing:.5px;text-transform:uppercase;z-index:2}
-.stat-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--lt);border-radius:12px;overflow:hidden;max-width:860px;margin:-20px auto 0;position:relative;z-index:2}
+.stat-bar{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--lt);border-radius:12px;overflow:hidden;max-width:860px;margin:32px auto 0;position:relative;z-index:2}
 .stat-bar .stat-box{background:var(--w);padding:28px 24px;text-align:center}
 .stat-num{font-size:36px;font-weight:800;color:var(--o);letter-spacing:-2px;line-height:1;margin-bottom:6px}
 .stat-label{font-size:12px;font-weight:600;color:var(--gr);text-transform:uppercase;letter-spacing:1px}
@@ -940,12 +940,12 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .step{display:flex;gap:20px;padding:18px 0;border-bottom:1px solid var(--lt)}
 .step:last-child{border-bottom:none}
 .step-n{flex-shrink:0;width:36px;height:36px;border-radius:50%;background:rgba(255,96,10,.1);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:var(--o)}
-.article .step h3,.article .step h4{font-size:15px;font-weight:700;margin:0 0 4px;color:var(--bk)}
+.article .step h3,.article .step h4,article .step h3,article .step h4{font-size:15px;font-weight:700;margin:0 0 4px;color:var(--bk)}
 
 .evidence-note{font-size:13px;color:#666;line-height:1.7;margin:28px 0;padding:18px 20px;border-left:3px solid var(--o);background:#f7f7f5}
 .evidence-note strong{color:var(--bk)}
 .evidence-note a{color:inherit;text-decoration:underline;text-underline-offset:2px}
-.article .step p{font-size:14px;line-height:1.65;color:var(--gr);margin:0}
+.article .step p,article .step p{font-size:14px;line-height:1.65;color:var(--gr);margin:0}
 .img-placeholder{width:100%;height:260px;background:linear-gradient(135deg,#f0ede8 0%,#e8e4de 100%);border-radius:10px;margin:28px 0;display:flex;align-items:center;justify-content:center;border:1.5px dashed rgba(0,0,0,.12)}
 .img-placeholder span{font-size:13px;color:rgba(0,0,0,.3);font-style:italic;text-align:center;padding:0 20px}
 .case-photo{margin:32px 0;border-radius:12px;overflow:hidden;background:var(--ow);border:1px solid var(--lt)}
@@ -972,15 +972,24 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .chart-note{font-size:11px;color:rgba(0,0,0,.3);font-style:italic;margin-top:8px}
 .cs-quote{background:var(--dk);border-radius:12px;padding:36px 40px;margin:36px 0;position:relative;overflow:hidden}
 .cs-quote::before{content:'"';position:absolute;top:-10px;left:24px;font-size:120px;color:rgba(255,96,10,.15);font-family:Georgia,serif;line-height:1}
-.article .cs-quote p{font-size:18px;font-style:italic;line-height:1.65;color:rgba(255,255,255,.85);margin-bottom:16px;position:relative}
+.article .cs-quote p,article .cs-quote p{font-size:18px;font-style:italic;line-height:1.65;color:rgba(255,255,255,.85);margin-bottom:16px;position:relative}
 .cs-quote-attr{font-size:13px;color:rgba(255,255,255,.45);font-weight:600;position:relative}
 .cs-quote-attr span{color:var(--o)}
+.cs-gallery{padding:48px 0;max-width:860px;margin:0 auto}
+.cs-gallery h3{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--o);margin-bottom:24px}
+.cs-gallery-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.cs-gallery-grid a,.cs-gallery-grid .cs-gallery-item{position:relative;overflow:hidden;border-radius:12px;background:var(--ow);border:1px solid var(--lt);cursor:pointer;display:block;aspect-ratio:4/3}
+.cs-gallery-grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s ease}
+.cs-gallery-grid a:hover img,.cs-gallery-grid .cs-gallery-item:hover img{transform:scale(1.04)}
+.cs-gallery-grid span{position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:6px 10px;border-radius:4px;opacity:0;transition:opacity .3s}
+.cs-gallery-grid a:hover span,.cs-gallery-grid .cs-gallery-item:hover span{opacity:1}
+@media(max-width:640px){.cs-gallery-grid{grid-template-columns:1fr}}
 .guide-links{margin:36px 0}
 .guide-link-card{display:flex;align-items:center;gap:16px;padding:16px 20px;border:1px solid var(--lt);border-radius:10px;text-decoration:none;color:inherit;margin-bottom:10px;transition:border-color .2s,box-shadow .2s;background:#fff}
 .guide-link-card:hover{border-color:rgba(255,96,10,.3);box-shadow:0 4px 16px rgba(255,96,10,.06)}
 .guide-link-card svg{flex-shrink:0;color:var(--o)}
-.article .guide-link-card h4{font-size:14px;font-weight:700;color:var(--bk);margin:0 0 2px}
-.article .guide-link-card p{font-size:12.5px;color:var(--gr);margin:0;line-height:1.55}
+.article .guide-link-card h4,article .guide-link-card h4{font-size:14px;font-weight:700;color:var(--bk);margin:0 0 2px}
+.article .guide-link-card p,article .guide-link-card p{font-size:12.5px;color:var(--gr);margin:0;line-height:1.55}
 .guide-link-arrow{margin-left:auto;color:var(--o);font-size:16px;flex-shrink:0}
 .ba-table{width:100%;border-collapse:collapse;margin:32px 0;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--lt)}
 .ba-table table{width:100%;border-collapse:collapse}
@@ -989,6 +998,14 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 .ba-table td:first-child{font-weight:700;color:var(--bk)}
 .ba-table td+td{border-left:1px solid var(--lt)}
 .ba-table tbody tr:nth-child(even){background:var(--ow)}
+
+/* Auto-style raw tables inside article bodies to match .ba-table treatment */
+.article table:not(.ba-table table),article table:not(.ba-table table){width:100%;border-collapse:collapse;margin:32px 0;border-radius:10px;overflow:hidden;background:#fff;border:1px solid var(--lt)}
+.article table:not(.ba-table table) th,article table:not(.ba-table table) th{background:var(--dk);color:#fff;text-align:left;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;padding:16px 18px}
+.article table:not(.ba-table table) td,article table:not(.ba-table table) td{vertical-align:top;font-size:14.5px;line-height:1.65;color:var(--gr);padding:16px 18px;border-top:1px solid var(--lt)}
+.article table:not(.ba-table table) td:first-child,article table:not(.ba-table table) td:first-child{font-weight:700;color:var(--bk)}
+.article table:not(.ba-table table) td+td,article table:not(.ba-table table) td+td{border-left:1px solid var(--lt)}
+.article table:not(.ba-table table) tbody tr:nth-child(even),article table:not(.ba-table table) tbody tr:nth-child(even){background:var(--ow)}
 
 /* Article body list and section-lead — used by EvergreenGuidePage */
 .article ul,.article ol{margin:20px 0 24px 24px;padding:0}
@@ -1034,8 +1051,8 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
 @media(max-width:768px){
   .cs-hero{padding:110px 24px 64px}
   .cs-meta{gap:12px}
-  .cs-hero-img{height:240px;margin-bottom:-32px}
-  .stat-bar{grid-template-columns:1fr;margin:0 24px}
+  .cs-hero-img{height:auto;min-height:200px;margin:32px 0 0}
+  .stat-bar{grid-template-columns:1fr;margin:16px 24px 0}
   .stats-band{padding:32px 24px}
   .stats-inner,.inline-stats{grid-template-columns:1fr}
   .step{gap:14px}
@@ -1044,6 +1061,7 @@ footer.guide-footer .fti p{font-size:13px;color:rgba(255,255,255,.5)}
   .case-flow span{transform:rotate(90deg);justify-self:center}
   .ba-table{display:block;overflow-x:auto}
   .ba-table table{min-width:560px}
+  .article table:not(.ba-table table),article table:not(.ba-table table){display:block;overflow-x:auto}
   .work-snapshot,.work-steps{grid-template-columns:1fr}
 }
 

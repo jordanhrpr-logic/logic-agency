@@ -1,6 +1,7 @@
 import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import CaseStudyFaqAccordion from '@/components/CaseStudyFaqAccordion';
+import FadeIn from '@/components/FadeIn';
 import Image from 'next/image';
 
 const faqs = [
@@ -173,23 +174,25 @@ export default function EchoWaterCaseStudy() {
         </div>
       </section>
 
-      <div className="stat-bar">
-        <div className="stat-box">
-          <div className="stat-num">10+</div>
-          <div className="stat-label">Retail Partners</div>
-          <div className="stat-note">Across 4 countries, up from one</div>
+      <FadeIn>
+        <div className="stat-bar">
+          <div className="stat-box">
+            <div className="stat-num">10+</div>
+            <div className="stat-label">Retail Partners</div>
+            <div className="stat-note">Across 4 countries, up from one</div>
+          </div>
+          <div className="stat-box">
+            <div className="stat-num">4</div>
+            <div className="stat-label">Display Formats</div>
+            <div className="stat-note">One system, flagship to shelf talker</div>
+          </div>
+          <div className="stat-box">
+            <div className="stat-num">13</div>
+            <div className="stat-label">Weeks to CES</div>
+            <div className="stat-note">From kickoff to a finished booth</div>
+          </div>
         </div>
-        <div className="stat-box">
-          <div className="stat-num">4</div>
-          <div className="stat-label">Display Formats</div>
-          <div className="stat-note">One system, flagship to shelf talker</div>
-        </div>
-        <div className="stat-box">
-          <div className="stat-num">13</div>
-          <div className="stat-label">Weeks to CES</div>
-          <div className="stat-note">From kickoff to a finished booth</div>
-        </div>
-      </div>
+      </FadeIn>
 
       <article>
         <div className="article-inner">
@@ -220,45 +223,49 @@ export default function EchoWaterCaseStudy() {
 
           <h2 id="what-logic-did-four-problems-one-system">What Logic Did: Four Problems, One System</h2>
 
-          <div className="step-list">
-            <div className="step">
-              <div className="step-n">1</div>
-              <div>
-                <h4>Fix the First Five Minutes</h4>
-                <p>We redesigned the opening experience inside the existing box: a molded pulp cover with a blind-embossed seal, and a setup label that explains the water and walks customers through first use. The goal was to turn a moment of confusion into a moment of confidence &mdash; before the customer touches the product.</p>
+          <FadeIn>
+            <div className="step-list">
+              <div className="step">
+                <div className="step-n">1</div>
+                <div>
+                  <h4>Fix the First Five Minutes</h4>
+                  <p>We redesigned the opening experience inside the existing box: a molded pulp cover with a blind-embossed seal, and a setup label that explains the water and walks customers through first use. The goal was to turn a moment of confusion into a moment of confidence &mdash; before the customer touches the product.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">2</div>
+                <div>
+                  <h4>Build the Hero Display</h4>
+                  <p>We designed a 6-ft backlit cabinet with an integrated video screen, made to sell the technology at a glance. It works on a trade show floor and in a premium store. The display needed to explain hydrogen water to someone walking by in three seconds &mdash; the video screen and product staging handle that without a sales rep present.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">3</div>
+                <div>
+                  <h4>Own the CES Booth</h4>
+                  <p>We planned the booth layout and traffic flow, specified matching counters and shelving, and managed fabricators to deliver everything to Las Vegas on schedule. CES has specific receiving windows, union labor requirements, and installation timelines &mdash; missing any of them means your booth isn&apos;t ready when doors open.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">4</div>
+                <div>
+                  <h4>Scale It Down for More Doors</h4>
+                  <p>We extended the design into an end cap, a counter display and a shelf talker, with a production cost framework so Echo&apos;s sales team could pitch mass retailers with real budgets. The flagship display tells the story; the scaled versions make it economically viable at hundreds of doors.</p>
+                </div>
               </div>
             </div>
-            <div className="step">
-              <div className="step-n">2</div>
-              <div>
-                <h4>Build the Hero Display</h4>
-                <p>We designed a 6-ft backlit cabinet with an integrated video screen, made to sell the technology at a glance. It works on a trade show floor and in a premium store. The display needed to explain hydrogen water to someone walking by in three seconds &mdash; the video screen and product staging handle that without a sales rep present.</p>
-              </div>
-            </div>
-            <div className="step">
-              <div className="step-n">3</div>
-              <div>
-                <h4>Own the CES Booth</h4>
-                <p>We planned the booth layout and traffic flow, specified matching counters and shelving, and managed fabricators to deliver everything to Las Vegas on schedule. CES has specific receiving windows, union labor requirements, and installation timelines &mdash; missing any of them means your booth isn&apos;t ready when doors open.</p>
-              </div>
-            </div>
-            <div className="step">
-              <div className="step-n">4</div>
-              <div>
-                <h4>Scale It Down for More Doors</h4>
-                <p>We extended the design into an end cap, a counter display and a shelf talker, with a production cost framework so Echo&apos;s sales team could pitch mass retailers with real budgets. The flagship display tells the story; the scaled versions make it economically viable at hundreds of doors.</p>
-              </div>
-            </div>
-          </div>
+          </FadeIn>
 
           <h2 id="the-outcome-from-one-retailer-to-ten-plus">The Outcome: From One Retailer to Ten-Plus</h2>
 
           <p>The new unboxing reduced returns and lifted reviews. Echo launched three new products from a finished booth at CES 2026 and now sells through more than ten retail partners, with a display program ready for each tier of retailer.</p>
 
-          <div className="cs-quote">
-            <p>&quot;We needed to look retail-ready at CES. Logic took us from concept to a finished booth in about three months.&quot;</p>
-            <div className="cs-quote-attr"><span>Echo Water Leadership</span></div>
-          </div>
+          <FadeIn>
+            <div className="cs-quote">
+              <p>&quot;We needed to look retail-ready at CES. Logic took us from concept to a finished booth in about three months.&quot;</p>
+              <div className="cs-quote-attr"><span>Echo Water Leadership</span></div>
+            </div>
+          </FadeIn>
 
           <p>The display system Echo took to CES wasn&apos;t a one-off booth investment. It was the starting point for a retail program &mdash; each format designed to scale down in cost and complexity while maintaining the same visual identity. That&apos;s what turns a trade show into a sales tool.</p>
 
@@ -294,6 +301,28 @@ export default function EchoWaterCaseStudy() {
 
         </div>
       </article>
+
+      <section className="sc wh" style={{ padding: '48px 40px' }}>
+        <FadeIn>
+          <div className="cs-gallery">
+            <h3>Project Gallery</h3>
+            <div className="cs-gallery-grid">
+              <div className="cs-gallery-item">
+                <Image src="/images/work/echo-water/display-family-studio.jpg" alt="Echo Water display family — backlit tower and wood shelf unit in studio" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Display Family</span>
+              </div>
+              <div className="cs-gallery-item">
+                <Image src="/images/work/echo-water/ces-booth-displays.jpg" alt="Echo Water CES 2026 booth with backlit floor-standing displays" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>CES 2026 Booth</span>
+              </div>
+              <div className="cs-gallery-item">
+                <Image src="/images/work/echo-water/counter-pop-display.png" alt="Echo Water counter POP display render for retail deployment" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Counter POP Display</span>
+              </div>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
 
       <section className="cta-band">
         <div className="cta-inner">

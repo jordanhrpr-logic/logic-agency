@@ -1,6 +1,7 @@
 import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import CaseStudyFaqAccordion from '@/components/CaseStudyFaqAccordion';
+import FadeIn from '@/components/FadeIn';
 import Image from 'next/image';
 
 const faqs = [
@@ -173,23 +174,25 @@ export default function KaleCaseStudy() {
         </div>
       </section>
 
-      <div className="stat-bar">
-        <div className="stat-box">
-          <div className="stat-num">~4 wks</div>
-          <div className="stat-label">Concept to Prototype</div>
-          <div className="stat-note">Working prototype in investors&apos; hands</div>
+      <FadeIn>
+        <div className="stat-bar">
+          <div className="stat-box">
+            <div className="stat-num">~4 wks</div>
+            <div className="stat-label">Concept to Prototype</div>
+            <div className="stat-note">Working prototype in investors&apos; hands</div>
+          </div>
+          <div className="stat-box">
+            <div className="stat-num">90</div>
+            <div className="stat-label">Prototype Cases</div>
+            <div className="stat-note">Delivered across event and beta runs</div>
+          </div>
+          <div className="stat-box">
+            <div className="stat-num">2</div>
+            <div className="stat-label">Prototype Paths</div>
+            <div className="stat-note">US and China evaluated side by side</div>
+          </div>
         </div>
-        <div className="stat-box">
-          <div className="stat-num">90</div>
-          <div className="stat-label">Prototype Cases</div>
-          <div className="stat-note">Delivered across event and beta runs</div>
-        </div>
-        <div className="stat-box">
-          <div className="stat-num">2</div>
-          <div className="stat-label">Prototype Paths</div>
-          <div className="stat-note">US and China evaluated side by side</div>
-        </div>
-      </div>
+      </FadeIn>
 
       <article>
         <div className="article-inner">
@@ -218,36 +221,38 @@ export default function KaleCaseStudy() {
 
           <h2 id="our-approach">Our Approach: Four Moves in Parallel</h2>
 
-          <div className="step-list">
-            <div className="step">
-              <div className="step-n">1</div>
-              <div>
-                <h4>Get It in Hand Fast</h4>
-                <p>We rebuilt the concept into production-ready CAD with our industrial design partner and delivered a painted, working prototype in time for Kale&apos;s investor presentation. Roughly four weeks from concept to a device investors could hold.</p>
+          <FadeIn>
+            <div className="step-list">
+              <div className="step">
+                <div className="step-n">1</div>
+                <div>
+                  <h4>Get It in Hand Fast</h4>
+                  <p>We rebuilt the concept into production-ready CAD with our industrial design partner and delivered a painted, working prototype in time for Kale&apos;s investor presentation. Roughly four weeks from concept to a device investors could hold.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">2</div>
+                <div>
+                  <h4>Answer the Hard Questions Early</h4>
+                  <p>We priced a per-unit bill of materials at 1,000 units, mapped US and China prototype paths with their trade-offs, and started the Samsung accessory authorization process. These are the questions investors ask &mdash; and the answers Kale had ready.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">3</div>
+                <div>
+                  <h4>Run the Prototype Factory</h4>
+                  <p>We managed tooling, test-fit iterations, and air freight for 50 event units in San Francisco, then 40 beta sets for Kale&apos;s founding families. Two production runs, two different purposes, same quality standard.</p>
+                </div>
+              </div>
+              <div className="step">
+                <div className="step-n">4</div>
+                <div>
+                  <h4>Solve Problems Before They Reach the Founder</h4>
+                  <p>When new molds produced soft panels, we moved production back to proven tooling, added a new cap, pen holder and insert, designed a simple mailer for a cleaner unboxing, and still delivered within weeks. The founder learned about the problem after it was fixed.</p>
+                </div>
               </div>
             </div>
-            <div className="step">
-              <div className="step-n">2</div>
-              <div>
-                <h4>Answer the Hard Questions Early</h4>
-                <p>We priced a per-unit bill of materials at 1,000 units, mapped US and China prototype paths with their trade-offs, and started the Samsung accessory authorization process. These are the questions investors ask &mdash; and the answers Kale had ready.</p>
-              </div>
-            </div>
-            <div className="step">
-              <div className="step-n">3</div>
-              <div>
-                <h4>Run the Prototype Factory</h4>
-                <p>We managed tooling, test-fit iterations, and air freight for 50 event units in San Francisco, then 40 beta sets for Kale&apos;s founding families. Two production runs, two different purposes, same quality standard.</p>
-              </div>
-            </div>
-            <div className="step">
-              <div className="step-n">4</div>
-              <div>
-                <h4>Solve Problems Before They Reach the Founder</h4>
-                <p>When new molds produced soft panels, we moved production back to proven tooling, added a new cap, pen holder and insert, designed a simple mailer for a cleaner unboxing, and still delivered within weeks. The founder learned about the problem after it was fixed.</p>
-              </div>
-            </div>
-          </div>
+          </FadeIn>
 
           <h2 id="the-outcome">The Outcome: Real Hardware on an Investor Timeline</h2>
 
@@ -255,10 +260,12 @@ export default function KaleCaseStudy() {
 
           <p>Kale is now planning a spring 2027 launch, with Logic mapping the path to mass production.</p>
 
-          <div className="cs-quote">
-            <p>&ldquo;Logic got a real device into our hands for our investor meetings, and that changed the conversation.&rdquo;</p>
-            <div className="cs-quote-attr"><span>Max Forsey</span> &mdash; Founder, Kale</div>
-          </div>
+          <FadeIn>
+            <div className="cs-quote">
+              <p>&ldquo;Logic got a real device into our hands for our investor meetings, and that changed the conversation.&rdquo;</p>
+              <div className="cs-quote-attr"><span>Max Forsey</span> &mdash; Founder, Kale</div>
+            </div>
+          </FadeIn>
 
           <h2 id="why-this-matters">Why This Matters for Venture-Backed Hardware Startups</h2>
 
@@ -281,6 +288,28 @@ export default function KaleCaseStudy() {
 
         </div>
       </article>
+
+      <section className="sc wh" style={{ padding: '48px 40px' }}>
+        <FadeIn>
+          <div className="cs-gallery">
+            <h3>Project Gallery</h3>
+            <div className="cs-gallery-grid">
+              <div className="cs-gallery-item">
+                <Image src="/images/work/kale/cad-prototypes-exploded.jpg" alt="Kale device CAD exploded view on tablet surrounded by physical prototypes" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>CAD &amp; Prototypes</span>
+              </div>
+              <div className="cs-gallery-item">
+                <Image src="/images/work/kale/device-green-case.jpg" alt="Kale device in green protective case — production-ready beta unit" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Beta Unit</span>
+              </div>
+              <div className="cs-gallery-item">
+                <Image src="/images/work/kale/event-kids-using.jpg" alt="Kids using Kale devices at a live event" width={800} height={600} sizes="(max-width: 640px) 100vw, 33vw" />
+                <span>Live Event &mdash; San Francisco</span>
+              </div>
+            </div>
+          </div>
+        </FadeIn>
+      </section>
 
       <section className="cta-band">
         <div className="cta-inner">
