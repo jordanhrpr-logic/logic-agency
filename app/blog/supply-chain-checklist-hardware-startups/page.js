@@ -53,20 +53,20 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    images: [{ url: 'https://www.logicagencyinc.com/images/work/kale/device-green-case.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.logicagencyinc.com/images/work/ces-2027/teal-drones/case-03.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Supply Chain Checklist for Hardware Startups After Funding',
     description: '12 items, month by month. Packaging, suppliers, compliance, QC, 3PL, inventory — from close to ship.',
-    images: ['https://www.logicagencyinc.com/images/work/kale/device-green-case.jpg'],
+    images: ['https://www.logicagencyinc.com/images/work/ces-2027/teal-drones/case-03.jpg'],
   },
 };
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/kale/device-green-case.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/ces-2027/teal-drones/case-03.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Nav variant="guide" />
@@ -86,7 +86,7 @@ export default function Page() {
       </section>
 
       <div className="b-feat">
-        <Image src="/images/work/kale/device-green-case.jpg" alt="Kale device in green protective case — from concept to production" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
+        <Image src="/images/work/ces-2027/teal-drones/case-03.jpg" alt="Kale device in green protective case — from concept to production" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
       <article className="gl">

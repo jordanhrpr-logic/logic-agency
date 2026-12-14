@@ -52,20 +52,20 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    images: [{ url: 'https://www.logicagencyinc.com/images/work/echo-water/display-family-studio.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.logicagencyinc.com/images/work/echo-water/ces-booth-displays.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'CES Packaging Checklist for Hardware Brands',
     description: '13-week countdown, display types and costs, LVCC logistics, and what buyers expect at CES.',
-    images: ['https://www.logicagencyinc.com/images/work/echo-water/display-family-studio.jpg'],
+    images: ['https://www.logicagencyinc.com/images/work/echo-water/ces-booth-displays.jpg'],
   },
 };
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/echo-water/display-family-studio.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/echo-water/ces-booth-displays.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Nav variant="guide" />
@@ -85,7 +85,7 @@ export default function Page() {
       </section>
 
       <div className="b-feat">
-        <Image src="/images/work/echo-water/display-family-studio.jpg" alt="Echo Water retail display family designed by Logic Agency for CES 2026" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
+        <Image src="/images/work/echo-water/ces-booth-displays.jpg" alt="Echo Water retail display family designed by Logic Agency for CES 2026" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
       <article className="gl">

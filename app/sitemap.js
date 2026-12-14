@@ -93,6 +93,11 @@ const modifiedByPath = {
   '/blog/packaging-crowdfunded-products': '2026-12-14',
   '/blog/supply-chain-checklist-hardware-startups': '2026-12-14',
   '/blog/pop-display-cost-guide': '2026-12-14',
+  '/blog/lithium-battery-packaging-compliance': '2026-12-14',
+  '/blog/ul-certification-consumer-electronics': '2026-12-14',
+  '/blog/multi-channel-packaging-hardware': '2026-12-14',
+  '/blog/trade-show-prototype-vs-production-packaging': '2026-12-14',
+  '/blog/packaging-testing-standards-hardware': '2026-12-14',
   '/industries/beauty-personal-care': '2026-11-19',
   '/industries/consumer-electronics': '2026-11-19',
 };

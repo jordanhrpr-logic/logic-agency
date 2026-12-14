@@ -52,20 +52,20 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    images: [{ url: 'https://www.logicagencyinc.com/images/work/echo-water/display-family-studio.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.logicagencyinc.com/images/work/sleepme/boxes-stacked.jpeg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Unboxing Experience Design for Hardware Products',
     description: 'The first-five-minutes framework for hardware brands. Reduce returns, earn social content, survive Amazon and retail.',
-    images: ['https://www.logicagencyinc.com/images/work/echo-water/display-family-studio.jpg'],
+    images: ['https://www.logicagencyinc.com/images/work/sleepme/boxes-stacked.jpeg'],
   },
 };
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/echo-water/display-family-studio.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/sleepme/boxes-stacked.jpeg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Nav variant="guide" />
@@ -85,7 +85,7 @@ export default function Page() {
       </section>
 
       <div className="b-feat">
-        <Image src="/images/work/echo-water/display-family-studio.jpg" alt="Echo Water product display family — packaging designed for retail and unboxing" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
+        <Image src="/images/work/sleepme/boxes-stacked.jpeg" alt="Echo Water product display family — packaging designed for retail and unboxing" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
       <article className="gl">

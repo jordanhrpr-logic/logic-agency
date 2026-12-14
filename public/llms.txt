@@ -134,6 +134,11 @@ Logic Agency is an outsourced packaging, supply chain, and operations team for b
 - [Packaging for Crowdfunded Products: Backer to Retail](https://www.logicagencyinc.com/blog/packaging-crowdfunded-products): The 3 packaging phases for Kickstarter and Indiegogo products — prototype demo, backer fulfillment, and retail-ready packaging
 - [Supply Chain Checklist for Hardware Startups After Funding](https://www.logicagencyinc.com/blog/supply-chain-checklist-hardware-startups): 12-item checklist by phase — packaging partner, BOM review, DFM, pilot run, QC system, 3PL selection, and production ramp
 - [POP Display Costs: What Brands Actually Pay in 2027](https://www.logicagencyinc.com/blog/pop-display-cost-guide): Counter, floor, endcap, sidekick, and pallet display cost ranges with material and quantity tradeoffs for retail expansion
+- [Lithium Battery Packaging Compliance](https://www.logicagencyinc.com/blog/lithium-battery-packaging-compliance): UN38.3 testing ($2K-$5K), Section I vs II classification, shipping marks, Amazon battery exemption sheets, air freight restrictions, and state-of-charge limits
+- [UL Certification for Consumer Electronics](https://www.logicagencyinc.com/blog/ul-certification-consumer-electronics): UL vs ETL vs CSA, certification timeline (12-16 weeks), cost ranges ($10K-$50K+), factory inspections, and the relationship between UL and FCC
+- [Multi-Channel Packaging for Hardware Brands](https://www.logicagencyinc.com/blog/multi-channel-packaging-hardware): Universal inner + channel outer strategy for Amazon SIOC, retail shelf, and DTC unboxing — DIM weight math, case-pack optimization, and cost modeling
+- [Trade Show Packaging vs. Production Packaging](https://www.logicagencyinc.com/blog/trade-show-prototype-vs-production-packaging): When to invest in demo packaging vs production tooling, cost comparison, the parallel-path approach, and the timing mistake that wastes $30K+
+- [Packaging Testing Standards for Hardware Products](https://www.logicagencyinc.com/blog/packaging-testing-standards-hardware): ISTA 1A/2A/3A vs 6-SIOC, ASTM D4169, what each test measures, cost ranges ($500-$3,000), common failures and fixes
 
 ## Contact
 

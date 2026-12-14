@@ -52,20 +52,20 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    images: [{ url: 'https://www.logicagencyinc.com/images/work/kale/cad-prototypes-exploded.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.logicagencyinc.com/images/work/kale/event-kids-using.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Packaging for Crowdfunded Products: Backer to Retail',
     description: 'The packaging roadmap for Kickstarter/Indiegogo products. What to spend on backers, when to invest for retail.',
-    images: ['https://www.logicagencyinc.com/images/work/kale/cad-prototypes-exploded.jpg'],
+    images: ['https://www.logicagencyinc.com/images/work/kale/event-kids-using.jpg'],
   },
 };
 
 export default function Page() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/kale/cad-prototypes-exploded.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...articleSchema, image: 'https://www.logicagencyinc.com/images/work/kale/event-kids-using.jpg', publisher: { ...articleSchema.publisher, logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' } } }) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <Nav variant="guide" />
@@ -85,7 +85,7 @@ export default function Page() {
       </section>
 
       <div className="b-feat">
-        <Image src="/images/work/kale/cad-prototypes-exploded.jpg" alt="Kale device CAD and prototype packaging — from concept to production" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
+        <Image src="/images/work/kale/event-kids-using.jpg" alt="Kale device CAD and prototype packaging — from concept to production" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
       <article className="gl">

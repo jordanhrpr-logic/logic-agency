@@ -103,13 +103,13 @@ export const metadata = {
     type: 'article',
     publishedTime: '2026-12-14',
     authors: ['Jordan Harper'],
-    images: [{ url: 'https://www.logicagencyinc.com/images/work/kale/cad-prototypes-exploded.jpg', width: 1200, height: 630 }],
+    images: [{ url: 'https://www.logicagencyinc.com/images/work/kale/device-green-case.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'DFM Packaging Checklist for Hardware Brands',
     description: 'The structural mistakes that add $2-5 per unit at scale — and the checklist that catches them before tooling.',
-    images: ['https://www.logicagencyinc.com/images/work/kale/cad-prototypes-exploded.jpg'],
+    images: ['https://www.logicagencyinc.com/images/work/kale/device-green-case.jpg'],
   },
 };
 
@@ -120,7 +120,7 @@ export default function Page() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
           ...articleSchema,
-          image: 'https://www.logicagencyinc.com/images/work/kale/cad-prototypes-exploded.jpg',
+          image: 'https://www.logicagencyinc.com/images/work/kale/device-green-case.jpg',
           publisher: {
             ...articleSchema.publisher,
             logo: { '@type': 'ImageObject', url: 'https://www.logicagencyinc.com/images/og-homepage.jpg' },
@@ -148,7 +148,7 @@ export default function Page() {
       </section>
 
       <div className="b-feat">
-        <Image src="/images/work/kale/cad-prototypes-exploded.jpg" alt="Hardware product CAD exploded view alongside physical prototypes and measurement tools" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
+        <Image src="/images/work/kale/device-green-case.jpg" alt="Hardware product CAD exploded view alongside physical prototypes and measurement tools" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
       <article className="gl">
