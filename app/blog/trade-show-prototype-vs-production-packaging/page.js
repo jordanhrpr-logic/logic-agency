@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'Should I use production packaging at a trade show?', answer: 'Only if your product design is locked and production tooling is complete. If the design might change — and for most pre-production hardware brands, it will — purpose-built trade show packaging is cheaper and faster. Investing $30,000-$50,000 in production tooling for packaging that may need revision after the show is a common waste.' },
@@ -62,6 +64,14 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'the-two-mistakes', label: 'Two Timing Mistakes' },
+  { id: 'when-demo-packaging-is-right', label: 'When Demo Is Right' },
+  { id: 'when-production-packaging-is-right', label: 'When Production Is Right' },
+  { id: 'the-parallel-path', label: 'The Parallel Path' },
+  { id: 'cost-comparison', label: 'Cost Comparison' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +98,8 @@ export default function Page() {
         <Image src="/images/work/ces-2027/futuremood/packaging.jpg" alt="Echo Water CES 2026 booth display packaging by Logic Agency" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -162,9 +173,11 @@ export default function Page() {
 
           <p>The demo packaging ships before the show. Production tooling starts at the same time and finishes on the production schedule. No timeline compromise on either track.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point &mdash; Echo Water at CES 2026:</strong> Logic built the CES 2026 booth display and product packaging in 13 weeks. The show packaging was designed for trade show presentation while production packaging ran on a parallel timeline for the retail program that followed. The result: 10+ retail partners across 4 countries, all supplied from the production packaging track that started during the show build. <a href="/work/echo-water">Read the full case study &rarr;</a></p>
           </div>
+          </FadeIn>
 
           <h2 id="cost-comparison">Cost Comparison: Demo vs. Production at the Wrong Time</h2>
 

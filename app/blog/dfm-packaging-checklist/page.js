@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const articleSchema = {
   "@context": "https://schema.org",
@@ -113,6 +115,14 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'what-dfm-means-for-packaging', label: 'What DFM Means' },
+  { id: 'the-dfm-checklist', label: 'The DFM Checklist' },
+  { id: 'when-to-start-dfm', label: 'When to Start DFM' },
+  { id: 'dfm-vs-dfa', label: 'DFM vs DFA' },
+  { id: 'the-hardware-dfm-gap', label: 'Why Hardware Brands Miss DFM' },
+];
+
 export default function Page() {
   return (
     <>
@@ -151,7 +161,8 @@ export default function Page() {
         <Image src="/images/work/kale/device-green-case.jpg" alt="Hardware product CAD exploded view alongside physical prototypes and measurement tools" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -171,9 +182,11 @@ export default function Page() {
 
           <p>For hardware brands, DFM is especially critical because the packaging often includes molded inserts, custom foam, rigid structures, and multi-component assemblies that interact with the product. A sleep-tech product with nine kit variations needs a different DFM approach than a single-SKU wireless speaker.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>The cost of skipping DFM:</strong> Every structural mistake caught after tooling costs 10&ndash;50x more to fix than one caught during design review. A draft angle correction during CAD review is a 15-minute change. The same correction after tooling requires re-cutting steel &mdash; $5,000&ndash;$20,000 and 4&ndash;8 weeks of delay.</p>
           </div>
+          </FadeIn>
 
           <h2 id="the-dfm-checklist">The DFM Packaging Checklist</h2>
 
@@ -253,9 +266,11 @@ export default function Page() {
             <li><strong>Amazon FNSKU + UPC:</strong> If selling through Amazon FBA, packaging needs both a UPC barcode and an Amazon FNSKU label. The <a href="/blog/hardware-packaging-amazon-fba">Amazon FBA packaging guide</a> covers SIOC certification and label requirements.</li>
           </ul>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> When Logic managed the <a href="/work/kale">Kale prototype program</a>, the first step was rebuilding a concept render into CAD geometry that a factory could actually tool and produce. The original design had insufficient draft angles and wall thicknesses that would have caused sink marks at production volumes. The DFM review took one week. Without it, the first production run would have required a full mold rework &mdash; 6 weeks and $15,000+.</p>
           </div>
+          </FadeIn>
 
           <h2 id="when-to-start-dfm">When to Start DFM Review</h2>
 

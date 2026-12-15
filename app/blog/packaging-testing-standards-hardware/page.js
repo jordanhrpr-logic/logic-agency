@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'What is the difference between ISTA and ASTM packaging tests?', answer: 'ISTA tests simulate real-world distribution hazards — drops, vibration, compression, and atmospheric conditions — to determine if packaging protects the product through the supply chain. ASTM tests are individual material and performance tests — burst strength, edge crush, puncture resistance, moisture resistance. ISTA tells you if the package system works. ASTM tells you if the materials meet specifications. Most brands need ISTA for validation and reference ASTM for material sourcing.' },
@@ -63,6 +65,15 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'ista-vs-astm', label: 'ISTA vs ASTM' },
+  { id: 'ista-test-protocols', label: 'ISTA Protocols' },
+  { id: 'astm-standards', label: 'ASTM Standards' },
+  { id: 'when-to-test', label: 'When to Test' },
+  { id: 'common-failures', label: 'Common Failures' },
+  { id: 'lab-testing-vs-real-world', label: 'Lab vs Real-World' },
+];
+
 export default function Page() {
   return (
     <>
@@ -89,7 +100,8 @@ export default function Page() {
         <Image src="/images/work/ces-2027/teal-drones/case-04.jpg" alt="Kale hardware device in protective packaging designed by Logic Agency" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -150,9 +162,11 @@ export default function Page() {
 
           <p>Passing ISTA 6-SIOC earns SIOC certification, which eliminates Amazon&rsquo;s prep fees ($1&ndash;$2+/unit) and avoids the overbox that adds DIM weight. For a hardware product selling 1,000+ units/month on Amazon, SIOC saves $12,000&ndash;$24,000+/year in prep and DIM weight fees.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>ISTA 6-SIOC vs. ISTA 6-Amazon:</strong> These are different tests. ISTA 6-Amazon tests whether a product survives Amazon&rsquo;s fulfillment center in an overbox. ISTA 6-SIOC tests whether it survives without an overbox. SIOC is harder to pass because the retail packaging must do all the protection work. If you want to eliminate prep fees, you need ISTA 6-SIOC. See our <a href="/blog/hardware-packaging-amazon-fba">Amazon FBA packaging guide</a> for the full SIOC framework.</p>
           </div>
+          </FadeIn>
 
           <h2 id="astm-standards">ASTM Standards for Reference</h2>
 
@@ -205,9 +219,11 @@ export default function Page() {
 
           <p>Lab testing gives you a validated baseline, not a guarantee. For high-value hardware products, run a parallel field test: ship 10&ndash;20 units through your actual distribution channels and inspect them on arrival. The field test catches the gaps that lab testing misses.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point &mdash; Kale:</strong> Logic ran the packaging validation for Kale&rsquo;s prototype cases before committing to the second production run. The first run of 90 units was a controlled beta. The packaging design was validated against handling conditions before scaling. <a href="/work/kale">Read the full Kale case study &rarr;</a></p>
           </div>
+          </FadeIn>
 
           <h2 id="faq" className="b-faq-h">FAQ</h2>
 

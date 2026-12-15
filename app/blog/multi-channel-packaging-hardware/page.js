@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'Can one package design work for Amazon, retail, and DTC?', answer: 'Rarely without compromise. Amazon penalizes oversize packaging with DIM weight fees. Retail needs shelf appeal and anti-theft compatibility. DTC rewards unboxing experience. The practical solution for most hardware brands is a universal inner package with channel-specific outer treatments — a retail sleeve for the shelf, a plain SIOC-ready version for Amazon, and an enhanced unboxing insert for DTC.' },
@@ -62,6 +64,15 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'the-channel-problem', label: 'The Channel Problem' },
+  { id: 'universal-inner-channel-outer', label: 'Universal Inner Strategy' },
+  { id: 'dim-weight-math', label: 'DIM Weight Math' },
+  { id: 'case-pack-math', label: 'Case-Pack Math' },
+  { id: 'cost-modeling', label: 'Cost Modeling' },
+  { id: 'how-echo-water-does-it', label: 'Echo Water Example' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +99,8 @@ export default function Page() {
         <Image src="/images/work/sleepme/boxes-lifestyle.jpeg" alt="SleepMe multi-channel packaging system with 9 kit variations" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -132,9 +144,11 @@ export default function Page() {
 
           <div className="audit-step"><div className="audit-n">4</div><div><h4>DTC outer: premium experience layer</h4><p>A branded outer box with printed interior, tissue paper, printed cards, or a magnetic closure. This is the layer that drives social sharing and repeat purchase perception. It wraps the same universal inner package. The DTC outer adds $1.00&ndash;$4.00 per unit depending on the experience level.</p></div></div>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point &mdash; SleepMe:</strong> Logic designed a modular packaging system for SleepMe that handles 9 kit variations from a shared component library. The same inner structure works across direct, Amazon, and retail. Each channel gets the right outer treatment without maintaining 9 separate packaging designs. <a href="/work/sleepme">See the full SleepMe case study &rarr;</a></p>
           </div>
+          </FadeIn>
 
           <h2 id="dim-weight-math">DIM Weight: The Math That Drives Multi-Channel Decisions</h2>
 
@@ -161,9 +175,11 @@ export default function Page() {
 
           <p>The math works backward from the pallet. A standard pallet is 48&rdquo; &times; 40&rdquo;. Master cartons should tile to those dimensions with minimal wasted space. Common case-pack sizes are 6, 12, or 24 units.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Design the inner unit first.</strong> Then verify it fits into case-pack multiples that tile to a pallet. If a 12-pack of your inner units creates a 25&rdquo; &times; 25&rdquo; master carton, that wastes 35% of pallet space. Adjust the inner unit dimensions early &mdash; a half-inch change at the unit level can save 10&ndash;15% on freight across the entire retail program.</p>
           </div>
+          </FadeIn>
 
           <h2 id="cost-modeling">Cost Modeling Across Channels</h2>
 

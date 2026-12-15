@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'How far in advance should a hardware brand start preparing packaging for CES?', answer: 'Minimum 13 weeks for a custom display program. That covers display design, structural engineering, fabrication, shipping to Las Vegas Convention Center, and contingency for revisions. Simpler setups with stock fixtures can compress to 8 weeks, but anything with custom backlit displays, integrated video, or multi-format systems needs the full timeline.' },
@@ -62,6 +64,15 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'why-ces-packaging-matters', label: 'Why CES Packaging Matters' },
+  { id: '13-week-countdown', label: '13-Week Countdown' },
+  { id: 'display-types', label: 'Display Types & Costs' },
+  { id: 'shipping-logistics', label: 'Shipping & Logistics' },
+  { id: 'retail-buyer-meetings', label: 'Retail Buyer Meetings' },
+  { id: 'post-ces', label: 'Post-CES Playbook' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +99,8 @@ export default function Page() {
         <Image src="/images/work/echo-water/ces-booth-displays.jpg" alt="Echo Water retail display family designed by Logic Agency for CES 2026" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -108,9 +120,11 @@ export default function Page() {
 
           <p>A product demo in a 3D-printed housing with a hand-printed label tells the buyer one thing: this brand is 12&ndash;18 months from being retail-ready. A product in finished packaging, displayed on a retail-ready unit with case-pack specs on the sell sheet, tells the buyer something different: I can place a PO.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> <a href="/work/echo-water">Echo Water</a> came to Logic 13 weeks before CES 2026. We designed, engineered, and fabricated a complete display program &mdash; backlit floor unit, counter display, and demo stations &mdash; shipped it to LVCC, and coordinated installation. The display system scaled from the CES floor to 10+ retail partners across 4 countries within 6 months. The <a href="/ces">CES landing page</a> shows the program in detail.</p>
           </div>
+          </FadeIn>
 
           <h2 id="13-week-countdown">The 13-Week CES Countdown</h2>
 
@@ -155,6 +169,7 @@ export default function Page() {
 
           <p>Retail buyers walk CES looking for products they can put on shelves. They are not looking for prototypes or concepts. Here is the minimum package for a productive buyer meeting:</p>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>Working product in finished packaging</h3><p>Not a prototype in a plain box. The product, in its retail packaging, with all labeling, inserts, and accessories. This demonstrates that the product is real and production-ready.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>Printed sell sheet with pricing</h3><p>Wholesale pricing, suggested retail price, margin structure (the buyer will calculate their margin immediately), case-pack configuration, and minimum order quantity. No pricing = no meeting.</p></div>
@@ -162,6 +177,7 @@ export default function Page() {
             <div className="cd-card"><div className="cd-num">4</div><h3>Compliance documentation</h3><p>UPC/barcode samples, case-pack specs, pallet configuration, any existing retail certifications (FCC, UL). Retailers want to know that you can actually ship to their distribution center without compliance issues.</p></div>
             <div className="cd-card"><div className="cd-num">5</div><h3>Production timeline</h3><p>When you can fulfill a first PO. Retailers plan 3&ndash;6 months ahead. If you cannot give a confident ship date, you are asking them to hold shelf space for a promise.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="post-ces">Post-CES: Turning Booth Interest Into Retail Programs</h2>
 

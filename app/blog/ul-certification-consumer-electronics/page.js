@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'How much does UL certification cost for consumer electronics?', answer: 'UL certification typically costs $10,000-$50,000+ depending on product complexity, the number of applicable standards, and whether you need multiple country certifications. A simple AC adapter runs $10,000-$15,000. A multi-function consumer electronics product with AC power, lithium battery, wireless, and moving parts can exceed $50,000. Add $5,000-$10,000 annually for follow-up factory inspections.' },
@@ -62,6 +64,17 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'what-ul-certification-is', label: 'What UL Certification Is' },
+  { id: 'ul-vs-etl-vs-csa', label: 'UL vs ETL vs CSA' },
+  { id: 'which-products-need-it', label: 'Which Products Need It' },
+  { id: 'the-certification-timeline', label: 'The Timeline' },
+  { id: 'what-certification-costs', label: 'What It Costs' },
+  { id: 'factory-inspections', label: 'Factory Inspections' },
+  { id: 'ul-and-fcc-relationship', label: 'UL and FCC' },
+  { id: 'label-requirements', label: 'Label Requirements' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +101,8 @@ export default function Page() {
         <Image src="/images/work/audio-enhancement/updated-packaging-interior.jpg" alt="Consumer electronics product interior packaging and safety certification" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -108,9 +122,11 @@ export default function Page() {
 
           <p>UL does not test for performance, electromagnetic compatibility, or radio compliance. That is <a href="/blog/fcc-certification-consumer-electronics">FCC&rsquo;s job</a>. UL tests whether the product will catch fire, electrocute someone, or fail in a way that creates a physical hazard.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>UL is not the government.</strong> UL is a private organization. Its certifications are not legally required at the federal level. But the market requires them. Try listing a powered consumer product on Amazon without a safety certification. Try getting product liability insurance without one. Try pitching Best Buy without one. The certification is effectively mandatory for any serious retail distribution.</p>
           </div>
+          </FadeIn>
 
           <h2 id="ul-vs-etl-vs-csa">UL vs. ETL vs. CSA: Which One Do You Need?</h2>
 
@@ -142,9 +158,11 @@ export default function Page() {
             <li><strong>Products sold through major retailers.</strong> Amazon, Best Buy, Target, Walmart, Costco all require safety certification for powered products. Some require it for non-powered products too.</li>
           </ul>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Low-power battery products</strong> (coin cell, AAA, AA) with no charging circuit and no heating function are the most likely to not need safety certification. But check with your retail partners. Some require it regardless.</p>
           </div>
+          </FadeIn>
 
           <h2 id="the-certification-timeline">The Certification Timeline: 12&ndash;16 Weeks</h2>
 

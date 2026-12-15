@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'What makes consumer electronics packaging different from CPG packaging?', answer: 'CE packaging must handle ESD protection, multi-accessory kitting, regulatory labeling (FCC, UL, Prop 65, battery warnings), anti-theft retail formats, and an unboxing experience that doubles as product onboarding. CPG packaging focuses on shelf appeal, freshness, and compliance with food or cosmetic regulations. The engineering complexity and regulatory surface area are both higher for CE.' },
@@ -62,6 +64,14 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'what-makes-ce-different', label: 'What Makes CE Different' },
+  { id: 'common-mistakes', label: 'Five Common Mistakes' },
+  { id: 'amazon-vs-retail-vs-dtc', label: 'Amazon vs Retail vs DTC' },
+  { id: 'cost-benchmarks', label: 'Cost Benchmarks' },
+  { id: 'how-logic-helps', label: 'How Logic Helps' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +98,8 @@ export default function Page() {
         <Image src="/images/work/audio-enhancement/teacher-box-blue-bg.jpg" alt="Audio Enhancement consumer electronics packaging by Logic Agency" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -120,6 +131,7 @@ export default function Page() {
 
           <h2 id="common-mistakes">The Five Mistakes CE Brands Make</h2>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>Using a CPG packaging supplier</h3><p>Most packaging suppliers work with food, beauty, and beverage brands. They have never specified an ESD-safe insert, designed around FCC label requirements, or engineered an anti-theft retail format. The result: a package that looks fine but fails compliance review at the first retail buyer meeting.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>Designing packaging for one channel</h3><p>DTC-only packaging fails Amazon SIOC and retail compliance. Amazon-optimized packaging looks terrible on a retail shelf. The fix is a modular system that shares an inner package and uses channel-specific overwrap or display formats.</p></div>
@@ -127,6 +139,7 @@ export default function Page() {
             <div className="cd-card"><div className="cd-num">4</div><h3>Leaving regulatory labeling to the last minute</h3><p>FCC, UL, Prop 65, and battery warnings all compete for surface area. If the packaging is designed before the regulatory labels are specified, the redesign to fit them costs $2,000&ndash;$5,000 and delays 2&ndash;4 weeks.</p></div>
             <div className="cd-card"><div className="cd-num">5</div><h3>Ignoring accessory kitting complexity</h3><p>A product with a charger, cable, manual, warranty card, and 3 adapters has 7 components that need to arrive together, undamaged, in the right orientation. Manual kitting at $0.50&ndash;$1.00 per unit is fine at 1,000 units. At 50,000 units, it costs more than automating the kitting line.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="amazon-vs-retail-vs-dtc">Amazon vs. Retail vs. DTC: One Product, Three Packaging Problems</h2>
 
@@ -145,9 +158,11 @@ export default function Page() {
 
           <p>The practical solution: design a universal inner package that handles protection, regulatory labeling, and the core unboxing experience. Then create channel-specific outer packaging &mdash; a branded mailer for DTC, a minimal SIOC-compliant carton for Amazon, and a retail-ready format with anti-theft compatibility for stores.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> <a href="/work/audio-enhancement">Audio Enhancement</a>&apos;s classroom microphone packaging was designed as a daily-use product hub, not just a shipping container. The same inner product arrangement works for DTC, B2B, and Amazon fulfillment &mdash; with format-specific outer packaging for each channel. The result: 20% shipping savings through right-sizing and zero per-channel redesign cost.</p>
           </div>
+          </FadeIn>
 
           <h2 id="cost-benchmarks">Packaging Cost Benchmarks for CE Products</h2>
 

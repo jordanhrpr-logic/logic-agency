@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'When should a hardware startup start building supply chain operations?', answer: 'As soon as funding closes. The 6-9 month window between funding and first shipment is shorter than most founders expect once you account for tooling lead times (6-10 weeks), supplier qualification (2-4 weeks), packaging development (4-8 weeks), and compliance testing (8-12 weeks). These workstreams overlap but they all need to start in the first 60 days.' },
@@ -63,6 +65,14 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'month-1', label: 'Month 1: Foundation' },
+  { id: 'month-2', label: 'Month 2: Engineering' },
+  { id: 'month-3-4', label: 'Months 3-4: Validation' },
+  { id: 'month-5-6', label: 'Months 5-6: Scale' },
+  { id: 'budget-summary', label: 'Budget Summary' },
+];
+
 export default function Page() {
   return (
     <>
@@ -89,7 +99,8 @@ export default function Page() {
         <Image src="/images/work/ces-2027/teal-drones/case-03.jpg" alt="Kale device in green protective case — from concept to production" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -119,9 +130,11 @@ export default function Page() {
 
           <div className="audit-step"><div className="audit-n">6</div><div><h4>Compliance plan and lab booking</h4><p>Identify every certification required for your target markets and channels: FCC (US), CE (EU), UL/ETL (safety), lithium battery (UN38.3), California Prop 65, and channel-specific requirements (Amazon, Best Buy, Target). Book lab time 6&ndash;8 weeks in advance &mdash; test labs are capacity-constrained in Q3-Q4 and slots fill early. See our <a href="/blog/fcc-certification-consumer-electronics">FCC Certification guide</a> for the full timeline.</p><p><strong>What founders get wrong:</strong> Assuming compliance testing takes 2 weeks. FCC alone takes 8&ndash;12 weeks. Add UL and international certifications and you are looking at 3&ndash;5 months.</p></div></div>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> When Logic worked with <a href="/work/kale">Kale</a>, the packaging and product engineering tracks ran in parallel. This compressed the prototype-to-production timeline enough to deliver 90 finished cases across two production runs in roughly four weeks. Sequential planning would have added 6&ndash;8 weeks.</p>
           </div>
+          </FadeIn>
 
           <h2 id="month-3-4">Months 3&ndash;4: Validation</h2>
 

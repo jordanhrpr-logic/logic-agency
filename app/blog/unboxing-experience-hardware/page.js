@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'What is unboxing experience design?', answer: 'Unboxing experience design is the deliberate engineering of the sequence a customer encounters when they open a product for the first time. It covers the outer packaging, the reveal sequence, component organization, printed materials, and the tactile quality of every touchpoint from seal to power-on. For hardware products, it also includes cable routing, accessory placement, and quick-start visibility.' },
@@ -62,6 +64,14 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'why-unboxing-matters-for-hardware', label: 'Why Unboxing Matters' },
+  { id: 'first-five-minutes', label: 'First Five Minutes Framework' },
+  { id: 'common-mistakes', label: 'Five Common Mistakes' },
+  { id: 'multi-channel-design', label: 'Multi-Channel Design' },
+  { id: 'materials-and-finish', label: 'Materials & Finish' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +98,8 @@ export default function Page() {
         <Image src="/images/work/sleepme/boxes-stacked.jpeg" alt="Echo Water product display family — packaging designed for retail and unboxing" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -110,11 +121,13 @@ export default function Page() {
 
           <p>That impression drives three measurable outcomes:</p>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>Return reduction</h3><p>Products that arrive confusing generate support tickets in the first 48 hours. Many of those tickets become returns. A clear unboxing sequence that gets the customer to &ldquo;working&rdquo; in under 5 minutes cuts first-week returns 5&ndash;10%.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>Social amplification</h3><p>Unboxing videos are organic marketing hardware brands cannot buy. A shareable unboxing earns impressions from an audience that has already self-selected as interested in your category. The packaging is the camera angle.</p></div>
             <div className="cd-card"><div className="cd-num">3</div><h3>Perceived value</h3><p>Packaging quality signals product quality. A consumer electronics product in a folding carton with a loose foam insert feels like $30 regardless of the technology inside. The same product in a fitted tray with a clean reveal sequence feels like $150.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="first-five-minutes">The First Five Minutes Framework</h2>
 
@@ -128,12 +141,15 @@ export default function Page() {
 
           <div className="audit-step"><div className="audit-n">4</div><div><h4>Minute 3&ndash;5: Power-on</h4><p>The product is out of the box, the cable is connected, and the customer powers it on for the first time. This moment should be seamless. If the product requires charging before first use, the quick-start card should say so <em>before</em> the customer reaches for the power button.</p></div></div>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> When Logic redesigned the <a href="/work/echo-water">Echo Water</a> unboxing experience, the original packaging was confusing customers about which components were included and what to do first. The redesign created a clear reveal sequence with visual orientation &mdash; and the brand now operates a 4-format retail display program across 10+ partners in 4 countries, all using the same unboxing architecture.</p>
           </div>
+          </FadeIn>
 
           <h2 id="common-mistakes">Five Unboxing Mistakes Hardware Brands Make</h2>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>Designing for Instagram, not the customer</h3><p>A beautiful flat-lay photo is not the same as a good unboxing experience. If the packaging looks great on camera but the customer cannot figure out how to get the product out, you have a marketing asset and a support problem.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>Over-engineering the insert</h3><p>A precision-machined foam insert costs $3&ndash;$8 per unit. A well-designed die-cut corrugated tray costs $0.40&ndash;$1.00 and can deliver the same reveal quality. Unless the product is fragile enough to need foam, the insert is consuming margin for no functional benefit.</p></div>
@@ -141,6 +157,7 @@ export default function Page() {
             <div className="cd-card"><div className="cd-num">4</div><h3>Burying the quick-start guide</h3><p>If the guide is at the bottom of the box under everything else, nobody reads it. Position it where it is visible immediately after the product is lifted &mdash; in the lid, on a flap, or as a wrap around the product.</p></div>
             <div className="cd-card"><div className="cd-num">5</div><h3>Different experiences across channels</h3><p>An Amazon customer who gets a bare product in a brown mailer and a retail customer who gets a premium shelf-ready box are having fundamentally different brand experiences. The unboxing should be channel-agnostic &mdash; the same inner experience regardless of how it shipped.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="multi-channel-design">Designing for Amazon and Retail Simultaneously</h2>
 

@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'How much does product packaging cost per unit?', answer: 'It depends on format, material, finish, and volume. A stock folding carton at 5,000+ units runs $0.50-$2.00. A rigid box with custom insert runs $3.00-$12.00. A thermoformed tray runs $0.30-$1.00. At low volumes (under 1,000), per-unit cost is 2-5x higher because setup and tooling charges are amortized across fewer units.' },
@@ -62,6 +64,15 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'cost-by-format', label: 'Cost by Format' },
+  { id: 'cost-by-category', label: 'Cost by Category' },
+  { id: 'what-drives-cost', label: 'What Drives Cost' },
+  { id: 'when-premium-pays', label: 'When Premium Pays' },
+  { id: 'reducing-cost-without-reducing-quality', label: 'Reducing Cost' },
+  { id: 'budgeting-framework', label: 'Budget Framework' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +99,8 @@ export default function Page() {
         <Image src="/images/work/sleepme/boxes-flat-lay.jpeg" alt="SleepMe ChiliPad packaging system — multiple box formats flat lay" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -137,9 +149,11 @@ export default function Page() {
             </tbody>
           </table>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>The rule of thumb:</strong> If packaging exceeds 15% of COGS and you are not in the premium or luxury tier, you are likely over-specified for your stage. <a href="/work/artilect">Artilect</a> was spending premium-tier packaging money on a brand that had outgrown the need for premium packaging signals. Logic engineered a 20% cost reduction and 95% material reduction without changing the brand perception.</p>
           </div>
+          </FadeIn>
 
           <h2 id="what-drives-cost">What Actually Drives Packaging Cost</h2>
 
@@ -177,6 +191,7 @@ export default function Page() {
 
           <p>The seven levers that produce 15&ndash;30% cost reduction without touching brand perception:</p>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>DIM weight engineering</h3><p>Right-size every box to the nearest carrier threshold. This one change saved <a href="/work/sleepme">SleepMe</a> oversize fees across 9 kit configurations.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>Format transition</h3><p>Move from rigid to folding carton when the brand no longer needs the premium signal. <a href="/work/artilect">Artilect</a> saved 20% on landed cost with a rigid-to-carton transition.</p></div>
@@ -186,6 +201,7 @@ export default function Page() {
             <div className="cd-card"><div className="cd-num">6</div><h3>Volume commitment</h3><p>Committing to 6&ndash;12 months of volume (not just one PO) earns 5&ndash;15% price breaks from most suppliers. The tradeoff is cash tied up in inventory.</p></div>
             <div className="cd-card"><div className="cd-num">7</div><h3>Dual sourcing</h3><p>Domestic for rush orders and small runs. International for planned production. The blended cost is lower than either source alone.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="budgeting-framework">Packaging Budget Framework for New Products</h2>
 

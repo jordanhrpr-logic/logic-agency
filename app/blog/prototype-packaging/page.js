@@ -3,6 +3,7 @@ import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import FadeIn from '@/components/FadeIn';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
 
 const faqs = [
   { question: 'How long does prototype packaging take from brief to golden sample?', answer: 'Plan for 4-8 weeks depending on complexity. Simple folding cartons with stock tooling can be faster. Custom molded inserts, rigid boxes with multi-step finishes, or structural designs requiring new tooling push toward 8-12 weeks. The key variable is usually tooling lead time, not design iteration.' },
@@ -63,6 +64,16 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'why-prototype-packaging-is-different', label: 'Why Prototype Packaging Is Different' },
+  { id: 'when-to-start', label: 'When to Start' },
+  { id: 'materials-and-formats', label: 'Materials and Formats' },
+  { id: 'moq-reality', label: 'MOQ Reality at Low Volumes' },
+  { id: 'common-mistakes', label: 'Six Costly Mistakes' },
+  { id: 'us-vs-china', label: 'US vs. China Sourcing' },
+  { id: 'how-logic-helps', label: 'How Logic Helps' },
+];
+
 export default function Page() {
   return (
     <>
@@ -89,7 +100,8 @@ export default function Page() {
         <Image src="/images/work/kale/cad-prototypes-exploded.jpg" alt="Kale device CAD and prototype packaging by Logic Agency" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">

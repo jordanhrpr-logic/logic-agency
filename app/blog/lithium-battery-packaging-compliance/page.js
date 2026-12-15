@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'How much does UN38.3 testing cost?', answer: 'UN38.3 testing typically runs $2,000-$5,000 per battery model. The cost depends on the number of cells, configurations (packed with equipment, contained in equipment, standalone), and whether you need testing for air transport classification. If you use an off-the-shelf battery with existing UN38.3 documentation from the cell manufacturer, you may not need to retest — but you still need the summary document on file.' },
@@ -63,6 +65,17 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'why-lithium-battery-compliance-matters', label: 'Why This Matters' },
+  { id: 'un38-3-testing', label: 'UN38.3 Testing' },
+  { id: 'shipping-classifications', label: 'Shipping Classifications' },
+  { id: 'packaging-marking-requirements', label: 'Marking Requirements' },
+  { id: 'amazon-fba-battery-documentation', label: 'Amazon FBA Batteries' },
+  { id: 'air-freight-restrictions', label: 'Air Freight Restrictions' },
+  { id: 'common-failure-modes', label: 'Common Failures' },
+  { id: 'how-logic-handles-battery-compliance', label: 'How Logic Helps' },
+];
+
 export default function Page() {
   return (
     <>
@@ -89,7 +102,8 @@ export default function Page() {
         <Image src="/images/work/audio-enhancement/old-packaging-1.jpeg" alt="Consumer electronics packaging with lithium battery compliance labeling" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -115,9 +129,11 @@ export default function Page() {
 
           <p>Every lithium battery must pass UN38.3 before it can be transported commercially. No exceptions. The testing must be performed by an accredited laboratory, and the results documented in a UN38.3 Test Summary that travels with the battery through the supply chain.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>If you use an off-the-shelf battery cell or module,</strong> the cell manufacturer likely has UN38.3 documentation. Request it before you order. If the manufacturer cannot provide a UN38.3 Test Summary, do not use that cell. You will need the document for every shipment, every Amazon listing, and every customs entry.</p>
           </div>
+          </FadeIn>
 
           <h3>What UN38.3 Testing Costs</h3>
 
@@ -140,9 +156,11 @@ export default function Page() {
 
           <div className="audit-step"><div className="audit-n">II</div><div><h4>Section II &mdash; Small Lithium Batteries</h4><p>Batteries under 100 Wh (lithium-ion) or under 2g lithium content (lithium-metal). This covers the vast majority of consumer electronics: smartphones, headphones, speakers, wearables, smart home devices, tablets, handheld gaming devices. Section II batteries ship with simplified packaging requirements and reduced documentation, but still need the UN lithium battery handling label on master cartons.</p></div></div>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Quick math:</strong> A typical 3.7V, 2,000 mAh lithium-ion battery is 7.4 Wh. Well under the 100 Wh limit. Even a laptop battery at 3.7V, 10,000 mAh is only 37 Wh. You have to get into power tools, e-bikes, or medical equipment before Section I becomes relevant.</p>
           </div>
+          </FadeIn>
 
           <h2 id="packaging-marking-requirements">Packaging Marking Requirements</h2>
 
@@ -196,9 +214,11 @@ export default function Page() {
             </tbody>
           </table>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>State of charge limit:</strong> Standalone lithium-ion batteries (not installed in a device) shipped by air must be at a state of charge no greater than 30%. This applies to spare batteries, replacement batteries, and batteries shipped separately from the device. Batteries installed in the product (&ldquo;contained in equipment&rdquo;) do not have a state-of-charge requirement for air transport.</p>
           </div>
+          </FadeIn>
 
           <h2 id="common-failure-modes">Common Failure Modes</h2>
 

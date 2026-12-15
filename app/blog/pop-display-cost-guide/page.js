@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'How much does a POP display cost?', answer: 'Countertop displays (CDUs) run $50-$350 per unit at production volumes. Floor-standing displays run $500-$2,800. Endcap displays run $200-$1,200. Sidekick/wing displays run $100-$500. Pallet displays run $300-$1,500. These ranges assume corrugated construction at 100+ unit quantities. Permanent displays with metal, wood, or acrylic construction cost 3-10x more but last 2-5 years versus 1-3 months for temporary displays.' },
@@ -63,6 +65,15 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'display-formats', label: 'Six Display Formats' },
+  { id: 'cost-drivers', label: 'Cost Drivers' },
+  { id: 'temp-vs-permanent', label: 'Temp vs Permanent' },
+  { id: 'test-to-scale', label: 'Test to Scale' },
+  { id: 'retailer-requirements', label: 'Retailer Requirements' },
+  { id: 'display-budget-framework', label: 'Budget Framework' },
+];
+
 export default function Page() {
   return (
     <>
@@ -89,7 +100,8 @@ export default function Page() {
         <Image src="/images/work/echo-water/counter-pop-display.jpg" alt="Echo Water counter POP display — retail display format example" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -133,9 +145,11 @@ export default function Page() {
 
           <div className="audit-step"><div className="audit-n">5</div><div><h4>Interchangeable graphics</h4><p>Designing the display with swappable header cards or magnetic panels adds $20&ndash;$50 per unit in construction cost but eliminates $200&ndash;$500 per unit in re-production cost when promotions change. For brands running seasonal campaigns or testing messaging, interchangeable graphics pay for themselves within 2 rotations.</p></div></div>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> <a href="/work/echo-water">Echo Water</a> launched a 4-format retail display program &mdash; from CES floor displays to countertop units to shelf-ready merchandisers &mdash; now deployed across 10+ retail partners in 4 countries. The program started with one format tested at CES 2026 and expanded format-by-format as each proved its velocity.</p>
           </div>
+          </FadeIn>
 
           <h2 id="temp-vs-permanent">Temporary vs. Permanent: The Economics</h2>
 

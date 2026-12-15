@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'How much does a custom retail display cost?', answer: 'Cost depends on format, materials, and quantity. Countertop displays run $50-$150 per unit at production volume (500+). Floor-standing displays run $150-$500. Endcap programs run $300-$800. These are per-unit production costs — design and tooling are separate (typically $3,000-$10,000 one-time). A one-off trade show hero display costs $5,000-$25,000 because it is hand-fabricated, not mass-produced.' },
@@ -62,6 +64,15 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'why-displays-matter', label: 'Why Displays Matter' },
+  { id: 'display-format-guide', label: 'Five Display Formats' },
+  { id: 'trade-show-vs-retail', label: 'Trade Show vs Retail' },
+  { id: 'cost-economics', label: 'Cost Economics' },
+  { id: 'pitching-retailers', label: 'Pitching Retailers' },
+  { id: 'how-logic-helps', label: 'How Logic Helps' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +99,8 @@ export default function Page() {
         <Image src="/images/work/echo-water/display-family-studio.jpg" alt="Echo Water retail display family — backlit tower, counter unit, and shelf display by Logic Agency" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -140,9 +152,11 @@ export default function Page() {
 
           <p>The mistake: designing a trade show display that cannot be cost-reduced into a retail format. The fix: start the design brief with both the flagship and the retail versions defined. The industrial designer creates one visual language. The packaging engineer adapts it into production-feasible formats.</p>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> <a href="/work/echo-water">Echo Water</a>&apos;s display program started as a CES 2026 floor display &mdash; backlit panels, integrated product demo stations, premium materials. Logic then engineered 3 additional retail formats from the same design language: a counter display for boutiques, a shelf display for mass retail, and a floor unit for specialty electronics. The 4-format program now operates in 10+ retail partners across 4 countries. The CES display was the proof of concept. The retail program is the revenue generator.</p>
           </div>
+          </FadeIn>
 
           <h2 id="cost-economics">Cost Economics: One-Off vs. Program</h2>
 

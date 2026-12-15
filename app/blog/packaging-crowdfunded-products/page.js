@@ -2,6 +2,8 @@ import Nav from '@/components/Nav';
 import FooterHome from '@/components/FooterHome';
 import GuideFaqAccordion from '@/components/GuideFaqAccordion';
 import Image from 'next/image';
+import BlogStickyToc from '@/components/BlogStickyToc';
+import FadeIn from '@/components/FadeIn';
 
 const faqs = [
   { question: 'When should a crowdfunded brand start thinking about packaging?', answer: 'During the campaign, not after. The campaign page shows a render of the product — but backers expect packaging when it arrives. Start structural packaging design when the product form factor is locked, typically 3-4 months before the fulfillment date. This runs in parallel with manufacturing tooling and does not add time to the schedule if planned correctly.' },
@@ -62,6 +64,14 @@ export const metadata = {
   },
 };
 
+const tocSections = [
+  { id: 'why-crowdfunded-packaging-is-different', label: "Why It's Different" },
+  { id: 'three-phases', label: 'Three Phases' },
+  { id: 'backer-fulfillment-specifics', label: 'Backer Fulfillment' },
+  { id: 'common-mistakes', label: 'Three $10K Mistakes' },
+  { id: 'transition-to-retail', label: 'Retail Transition' },
+];
+
 export default function Page() {
   return (
     <>
@@ -88,7 +98,8 @@ export default function Page() {
         <Image src="/images/work/kale/event-kids-using.jpg" alt="Kale device CAD and prototype packaging — from concept to production" className="b-feat-img" width={1200} height={630} sizes="100vw" priority />
       </div>
 
-      <article className="gl">
+      <article className="article-with-sticky-toc gl">
+        <BlogStickyToc sections={tocSections} />
         <div className="article-inner">
 
           <div className="b-takeaways">
@@ -116,9 +127,11 @@ export default function Page() {
 
           <div className="audit-step"><div className="audit-n">3</div><div><h4>Phase 3: Retail packaging</h4><p>Purpose: shelf-ready packaging for retail distribution. Volume: 5,000+ units. This is a different product. It needs UPC, compliance labels, case-pack configuration, anti-theft compatibility (for electronics), and dimensions that fit retailer planograms. Do not design this packaging until after backer feedback confirms product-market fit. Budget: $5,000&ndash;$25,000 for design + tooling + first run.</p></div></div>
 
+          <FadeIn>
           <div className="callout">
             <p><strong>Proof point:</strong> <a href="/work/kale">Kale</a>, a venture-backed kids computer startup, needed prototype packaging before the product was finalized. Logic produced 90 painted, working prototype cases across two production runs in roughly four weeks. The packaging was designed to survive demos and beta testing &mdash; not mass retail. Retail packaging came later, after the form factor was validated.</p>
           </div>
+          </FadeIn>
 
           <h2 id="backer-fulfillment-specifics">Backer Fulfillment Packaging: What to Spend and What to Skip</h2>
 
@@ -138,11 +151,13 @@ export default function Page() {
 
           <h2 id="common-mistakes">Three Mistakes That Cost $10K+</h2>
 
+          <FadeIn>
           <div className="cd-grid">
             <div className="cd-card"><div className="cd-num">1</div><h3>Retail-grade packaging for backer fulfillment</h3><p>Spending $6&ndash;$10 per unit on shelf-ready packaging that ships in a mailer box to a backer&apos;s doorstep. The backer does not care about retail shelf appeal. They care about whether the product works. At 2,000 units, the difference between $2/unit backer packaging and $8/unit retail packaging is $12,000 &mdash; cash that should be in inventory or marketing.</p></div>
             <div className="cd-card"><div className="cd-num">2</div><h3>No drop testing before fulfillment</h3><p>Shipping 2,000 units without testing whether the packaging survives the carrier network. Damage rates of 10&ndash;30% are common for untested packaging. At $40 average order value, 20% damage on 2,000 units is $16,000 in replacements plus shipping plus customer recovery. A $500 drop test prevents this.</p></div>
             <div className="cd-card"><div className="cd-num">3</div><h3>Packaging ordered before product is final</h3><p>Committing to tooling while the product is still changing dimensions. One revision to the product width invalidates the insert, the box, and potentially the shipper. Tooling is $500&ndash;$6,000 per format depending on complexity. If you have to re-cut, you pay twice.</p></div>
           </div>
+          </FadeIn>
 
           <h2 id="transition-to-retail">The Retail Transition: When and How</h2>
 
